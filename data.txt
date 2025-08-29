@@ -1,0 +1,3570 @@
+ERROR_SUCCESS
+0 (0x0)
+作業已成功完成。
+ERROR_INVALID_FUNCTION
+1 (0x1)
+不正確的函數。
+ERROR_FILE_NOT_FOUND
+2 (0x2)
+系統找不到指定的檔案。
+ERROR_PATH_NOT_FOUND
+3 (0x3)
+系統找不到所指定的路徑。
+ERROR_TOO_MANY_OPEN_FILES
+4 (0x4)
+系統無法開啟檔案。
+ERROR_ACCESS_DENIED
+5 (0x5)
+存取遭到拒絕。
+ERROR_INVALID_HANDLE
+6 (0x6)
+控制代碼無效。
+ERROR_ARENA_TRASHED
+7 (0x7)
+儲存控制區塊已終結。
+ERROR_NOT_ENOUGH_MEMORY
+8 (0x8)
+沒有足夠的記憶體資源可用來處理此命令。
+ERROR_INVALID_BLOCK
+9 (0x9)
+儲存體控制區塊位址無效。
+ERROR_BAD_ENVIRONMENT
+10 (0xA)
+環境不正確。
+ERROR_BAD_FORMAT
+11 (0xB)
+嘗試載入了格式不正確的程式。
+ERROR_INVALID_ACCESS
+12 (0xC)
+存取碼無效。
+ERROR_INVALID_DATA
+13 (0xD)
+資料無效。
+ERROR_OUTOFMEMORY
+14 (0xE)
+儲存體不足，無法完成此作業。
+ERROR_INVALID_DRIVE
+15 (0xF)
+系統找不到指定的磁片磁碟機。
+ERROR_CURRENT_DIRECTORY
+16 (0x10)
+無法移除目錄。
+ERROR_NOT_SAME_DEVICE
+17 (0x11)
+系統無法將檔案移至不同的磁片磁碟機。
+ERROR_NO_MORE_FILES
+18 (0x12)
+沒有其他檔案。
+ERROR_WRITE_PROTECT
+19 (0x13)
+媒體受到寫入保護。
+ERROR_BAD_UNIT
+20 (0x14)
+系統找不到指定的裝置。
+ERROR_NOT_READY
+21 (0x15)
+裝置未就緒。
+ERROR_BAD_COMMAND
+22 (0x16)
+裝置無法辨識命令。
+ERROR_CRC
+23 (0x17)
+資料錯誤 (迴圈備援檢查) 。
+ERROR_BAD_LENGTH
+24 (0x18)
+程式發出命令，但命令長度不正確。
+ERROR_SEEK
+25 (0x19)
+磁片磁碟機在磁片上找不到特定區域或追蹤。
+ERROR_NOT_DOS_DISK
+26 (0x1A)
+無法存取指定的磁片或磁片。
+ERROR_SECTOR_NOT_FOUND
+27 (0x1B)
+磁片磁碟機找不到所要求的磁區。
+ERROR_OUT_OF_PAPER
+28 (0x1C)
+印表機紙張用完。
+ERROR_WRITE_FAULT
+29 (0x1D)
+系統無法寫入指定的裝置。
+ERROR_READ_FAULT
+30 (0x1E)
+系統無法從指定的裝置讀取。
+ERROR_GEN_FAILURE
+31 (0x1F)
+連接至系統的裝置無法運作。
+ERROR_SHARING_VIOLATION
+32 (0x20)
+由於已有另一個處理序正在使用該檔案，所以此處理序無法存取該檔案。
+ERROR_LOCK_VIOLATION
+33 (0x21)
+處理序無法存取檔案，因為其他處理序鎖定了該檔案的一部分。
+ERROR_WRONG_DISK
+34 (0x22)
+磁片磁碟機中有錯誤的磁片磁碟機。 將 %2 (磁片區序號： %3) 插入磁片磁碟機 %1。
+ERROR_SHARING_BUFFER_EXCEEDED
+36 (0x24)
+開啟太多檔案以供共用。
+ERROR_HANDLE_EOF
+38 (0x26)
+已到達檔案的結尾。
+ERROR_HANDLE_DISK_FULL
+39 (0x27)
+磁碟已滿。
+ERROR_NOT_SUPPORTED
+50 (0x32)
+不支援此要求。
+ERROR_REM_NOT_LIST
+51 (0x33)
+Windows 找不到網路路徑。 確認網路路徑正確，且目的地電腦未忙碌或關閉。 如果 Windows 仍然找不到網路路徑，請連絡您的網路系統管理員。
+ERROR_DUP_NAME
+52 (0x34)
+您未連線，因為網路上存在重複的名稱。 如果加入網域，請移至 主控台 中的 [系統]，以變更電腦名稱稱，然後再試一次。 如果加入工作組，請選擇另一個工作組名稱。
+ERROR_BAD_NETPATH
+53 (0x35)
+找不到網路路徑。
+ERROR_NETWORK_BUSY
+54 (0x36)
+網路忙碌中。
+ERROR_DEV_NOT_EXIST
+55 (0x37)
+指定的網路資源或裝置已無法使用。
+ERROR_TOO_MANY_CMDS
+56 (0x38)
+已達到網路 BIOS 命令限制。
+ERROR_ADAP_HDW_ERR
+57 (0x39)
+發生網路介面卡硬體錯誤。
+ERROR_BAD_NET_RESP
+58 (0x3A)
+指定的伺服器無法執行要求的作業。
+ERROR_UNEXP_NET_ERR
+59 (0x3B)
+發生未預期的網路錯誤。
+ERROR_BAD_REM_ADAP
+60 (0x3C)
+遠端配接器不相容。
+ERROR_PRINTQ_FULL
+61 (0x3D)
+印表機佇列已滿。
+ERROR_NO_SPOOL_SPACE
+62 (0x3E)
+伺服器上無法使用等候列印的檔案儲存空間。
+ERROR_PRINT_CANCELLED
+63 (0x3F)
+正在等候列印的檔案已刪除。
+ERROR_NETNAME_DELETED
+64 (0x40)
+指定的網路名稱不再可用。
+ERROR_NETWORK_ACCESS_DENIED
+65 (0x41)
+網路存取遭到拒絕。
+ERROR_BAD_DEV_TYPE
+66 (0x42)
+網路資源類型不正確。
+ERROR_BAD_NET_NAME
+67 (0x43)
+找不到網路名稱。
+ERROR_TOO_MANY_NAMES
+68 (0x44)
+超過本機電腦網路介面卡的名稱限制。
+ERROR_TOO_MANY_SESS
+69 (0x45)
+已超過網路 BIOS 會話限制。
+ERROR_SHARING_PAUSED
+70 (0x46)
+遠端伺服器已暫停或正在啟動。
+ERROR_REQ_NOT_ACCEP
+71 (0x47)
+目前無法再對這個遠端電腦進行連線，因為電腦可以接受的連線數量已多。
+ERROR_REDIR_PAUSED
+72 (0x48)
+指定的印表機或磁片裝置已暫停。
+ERROR_FILE_EXISTS
+80 (0x50)
+檔案存在。
+ERROR_CANNOT_MAKE
+82 (0x52)
+無法建立目錄或檔案。
+ERROR_FAIL_I24
+83 (0x53)
+INT 24 失敗。
+ERROR_OUT_OF_STRUCTURES
+84 (0x54)
+無法儲存來處理此要求。
+ERROR_ALREADY_ASSIGNED
+85 (0x55)
+本機裝置名稱已在使用中。
+ERROR_INVALID_PASSWORD
+86 (0x56)
+指定的網路密碼不正確。
+ERROR_INVALID_PARAMETER
+87 (0x57)
+參數錯誤。
+ERROR_NET_WRITE_FAULT
+88 (0x58)
+網路上發生寫入錯誤。
+ERROR_NO_PROC_SLOTS
+89 (0x59)
+系統目前無法啟動另一個進程。
+ERROR_TOO_MANY_SEMAPHORES
+100 (0x64)
+無法建立另一個系統號志。
+ERROR_EXCL_SEM_ALREADY_OWNED
+101 (0x65)
+獨佔號志是由另一個進程所擁有。
+ERROR_SEM_IS_SET
+102 (0x66)
+號志已設定且無法關閉。
+ERROR_TOO_MANY_SEM_REQUESTS
+103 (0x67)
+無法再次設定號志。
+ERROR_INVALID_AT_INTERRUPT_TIME
+104 (0x68)
+在中斷時無法要求獨佔號志。
+ERROR_SEM_OWNER_DIED
+105 (0x69)
+這個旗號先前的擁有權已結束。
+ERROR_SEM_USER_LIMIT
+106 (0x6A)
+插入磁片磁碟機 %1 的磁片磁碟機。
+ERROR_DISK_CHANGE
+107 (0x6B)
+程式已停止，因為未插入替代的磁片。
+ERROR_DRIVE_LOCKED
+108 (0x6C)
+磁片正在使用中，或由另一個進程鎖定。
+ERROR_BROKEN_PIPE
+109 (0x6D)
+管道已結束。
+ERROR_OPEN_FAILED
+110 (0x6E)
+系統無法開啟指定的裝置或檔案。
+ERROR_BUFFER_OVERFLOW
+111 (0x6F)
+檔案名稱太長。
+ERROR_DISK_FULL
+112 (0x70)
+磁碟的空間不足。
+ERROR_NO_MORE_SEARCH_HANDLES
+113 (0x71)
+沒有其他可用的內部檔案識別碼。
+ERROR_INVALID_TARGET_HANDLE
+114 (0x72)
+目標內部檔案識別碼不正確。
+ERROR_INVALID_CATEGORY
+117 (0x75)
+應用程式所發出的 IOCTL 呼叫不正確。
+ERROR_INVALID_VERIFY_SWITCH
+118 (0x76)
+寫入時驗證參數值不正確。
+ERROR_BAD_DRIVER_LEVEL
+119 (0x77)
+系統不支援要求的命令。
+ERROR_CALL_NOT_IMPLEMENTED
+120 (0x78)
+此系統不支援此函式。
+ERROR_SEM_TIMEOUT
+121 (0x79)
+號志逾時期間已過期。
+ERROR_INSUFFICIENT_BUFFER
+122 (0x7A)
+傳遞至系統呼叫的資料區域太小。
+ERROR_INVALID_NAME
+123 (0x7B)
+檔案名、目錄名稱或磁片區標籤語法不正確。
+ERROR_INVALID_LEVEL
+124 (0x7C)
+系統呼叫層級不正確。
+ERROR_NO_VOLUME_LABEL
+125 (0x7D)
+磁片沒有磁片區標籤。
+ERROR_MOD_NOT_FOUND
+126 (0x7E)
+找不到指定的模組。
+ERROR_PROC_NOT_FOUND
+127 (0x7F)
+找不到指定的程式。
+ERROR_WAIT_NO_CHILDREN
+128 (0x80)
+沒有要等候的子進程。
+ERROR_CHILD_NOT_COMPLETE
+129 (0x81)
+%1 應用程式無法在 Win32 模式中執行。
+ERROR_DIRECT_ACCESS_HANDLE
+130 (0x82)
+嘗試針對原始磁片 I/O 以外的作業，對開啟的磁碟分割使用檔案控制代碼。
+ERROR_NEGATIVE_SEEK
+131 (0x83)
+嘗試在檔案開頭之前移動檔案指標。
+ERROR_SEEK_ON_DEVICE
+132 (0x84)
+無法在指定的裝置或檔案上設定檔案指標。
+ERROR_IS_JOIN_TARGET
+133 (0x85)
+JOIN 或 SUBST 命令不能用於包含先前聯結磁片磁碟機的磁片磁碟機。
+ERROR_IS_JOINED
+134 (0x86)
+嘗試在已加入的磁片磁碟機上使用 JOIN 或 SUBST 命令。
+ERROR_IS_SUBSTED
+135 (0x87)
+嘗試在已取代的磁片磁碟機上使用 JOIN 或 SUBST 命令。
+ERROR_NOT_JOINED
+136 (0x88)
+系統嘗試刪除未加入之磁片磁碟機的 JOIN。
+ERROR_NOT_SUBSTED
+137 (0x89)
+系統嘗試刪除未取代之磁片磁碟機的替代專案。
+ERROR_JOIN_TO_JOIN
+138 (0x8A)
+系統嘗試將磁片磁碟機加入已加入磁片磁碟機上的目錄。
+ERROR_SUBST_TO_SUBST
+139 (0x8B)
+系統嘗試將磁片磁碟機取代為替代磁片磁碟機上的目錄。
+ERROR_JOIN_TO_SUBST
+140 (0x8C)
+系統嘗試將磁片磁碟機加入替代磁片磁碟機上的目錄。
+ERROR_SUBST_TO_JOIN
+141 (0x8D)
+系統嘗試將磁片磁碟機 SUBST 到已加入磁片磁碟機上的目錄。
+ERROR_BUSY_DRIVE
+142 (0x8E)
+系統目前無法執行 JOIN 或 SUBST。
+ERROR_SAME_DRIVE
+143 (0x8F)
+系統無法將磁片磁碟機聯結或取代為相同磁片磁碟機上的目錄。
+ERROR_DIR_NOT_ROOT
+144 (0x90)
+目錄不是根目錄的子目錄。
+ERROR_DIR_NOT_EMPTY
+145 (0x91)
+目錄不是空的。
+ERROR_IS_SUBST_PATH
+146 (0x92)
+指定的路徑正用於替代專案。
+ERROR_IS_JOIN_PATH
+147 (0x93)
+沒有足夠的資源可用來處理此命令。
+ERROR_PATH_BUSY
+148 (0x94)
+目前無法使用指定的路徑。
+ERROR_IS_SUBST_TARGET
+149 (0x95)
+嘗試聯結或取代磁片磁碟機上的目錄是上一個替代專案的目標磁片磁碟機。
+ERROR_SYSTEM_TRACE
+150 (0x96)
+您的CONFIG.SYS檔案中未指定系統追蹤資訊，或不允許追蹤。
+ERROR_INVALID_EVENT_COUNT
+151 (0x97)
+DosMuxSemWait 的指定號志事件數目不正確。
+ERROR_TOO_MANY_MUXWAITERS
+152 (0x98)
+DosMuxSemWait 未執行;已設定太多號志。
+ERROR_INVALID_LIST_FORMAT
+153 (0x99)
+DosMuxSemWait 清單不正確。
+ERROR_LABEL_TOO_LONG
+154 (0x9A)
+您輸入的磁片區標籤超過目的檔案系統的標籤字元限制。
+ERROR_TOO_MANY_TCBS
+155 (0x9B)
+無法建立另一個執行緒。
+ERROR_SIGNAL_REFUSED
+156 (0x9C)
+收件者程式已拒絕訊號。
+ERROR_DISCARDED
+157 (0x9D)
+區段已捨棄且無法鎖定。
+ERROR_NOT_LOCKED
+158 (0x9E)
+區段已解除鎖定。
+ERROR_BAD_THREADID_ADDR
+159 (0x9F)
+執行緒識別碼的位址不正確。
+ERROR_BAD_ARGUMENTS
+160 (0xA0)
+一或多個引數不正確。
+ERROR_BAD_PATHNAME
+161 (0xA1)
+指定的路徑無效。
+ERROR_SIGNAL_PENDING
+162 (0xA2)
+訊號已經擱置中。
+ERROR_MAX_THRDS_REACHED
+164 (0xA4)
+系統無法建立更多執行緒。
+ERROR_LOCK_FAILED
+167 (0xA7)
+無法鎖定檔案的區域。
+ERROR_BUSY
+170 (0xAA)
+要求的資源正在使用中。
+ERROR_DEVICE_SUPPORT_IN_PROGRESS
+171 (0xAB)
+裝置的命令支援偵測正在進行中。
+ERROR_CANCEL_VIOLATION
+173 (0xAD)
+提供的取消區域未完成鎖定要求。
+ERROR_ATOMIC_LOCKS_NOT_SUPPORTED
+174 (0xAE)
+檔案系統不支援鎖定類型的不可部分完成變更。
+ERROR_INVALID_SEGMENT_NUMBER
+180 (0xB4)
+系統偵測到的區段號碼不正確。
+ERROR_INVALID_ORDINAL
+182 (0xB6)
+作業系統無法執行 %1。
+ERROR_ALREADY_EXISTS
+183 (0xB7)
+無法建立檔案，該檔案已存在。
+ERROR_INVALID_FLAG_NUMBER
+186 (0xBA)
+傳遞的旗標不正確。
+ERROR_SEM_NOT_FOUND
+187 (0xBB)
+找不到指定的系統旗號名稱。
+ERROR_INVALID_STARTING_CODESEG
+188 (0xBC)
+作業系統無法執行 %1。
+ERROR_INVALID_STACKSEG
+189 (0xBD)
+作業系統無法執行 %1。
+ERROR_INVALID_MODULETYPE
+190 (0xBE)
+作業系統無法執行 %1。
+ERROR_INVALID_EXE_SIGNATURE
+191 (0xBF)
+無法在 Win32 模式中執行 %1。
+ERROR_EXE_MARKED_INVALID
+192 (0xC0)
+作業系統無法執行 %1。
+ERROR_BAD_EXE_FORMAT
+193 (0xC1)
+%1 不是有效的 Win32 應用程式。
+ERROR_ITERATED_DATA_EXCEEDS_64k
+194 (0xC2)
+作業系統無法執行 %1。
+ERROR_INVALID_MINALLOCSIZE
+195 (0xC3)
+作業系統無法執行 %1。
+ERROR_DYNLINK_FROM_INVALID_RING
+196 (0xC4)
+作業系統無法執行此應用程式程式。
+ERROR_IOPL_NOT_ENABLED
+197 (0xC5)
+作業系統目前未設定為執行此應用程式。
+ERROR_INVALID_SEGDPL
+198 (0xC6)
+作業系統無法執行 %1。
+ERROR_AUTODATASEG_EXCEEDS_64k
+199 (0xC7)
+作業系統無法執行此應用程式程式。
+ERROR_RING2SEG_MUST_BE_MOVABLE
+200 (0xC8)
+程式碼片段不能大於或等於 64K。
+ERROR_RELOC_CHAIN_XEEDS_SEGLIM
+201 (0xC9)
+作業系統無法執行 %1。
+ERROR_INFLOOP_IN_RELOC_CHAIN
+202 (0xCA)
+作業系統無法執行 %1。
+ERROR_ENVVAR_NOT_FOUND
+203 (0xCB)
+系統找不到輸入的環境選項。
+ERROR_NO_SIGNAL_SENT
+205 (0xCD)
+命令子樹中沒有任何進程具有訊號處理常式。
+ERROR_FILENAME_EXCED_RANGE
+206 (0xCE)
+檔案名或副檔名太長。
+ERROR_RING2_STACK_IN_USE
+207 (0xCF)
+通道 2 堆疊正在使用中。
+ERROR_META_EXPANSION_TOO_LONG
+208 (0xD0)
+通用檔案名字元 * 或 ？，輸入不正確或指定太多通用檔案名字元。
+ERROR_INVALID_SIGNAL_NUMBER
+209 (0xD1)
+張貼的訊號不正確。
+ERROR_THREAD_1_INACTIVE
+210 (0xD2)
+無法設定訊號處理常式。
+ERROR_LOCKED
+212 (0xD4)
+區段已鎖定且無法重新配置。
+ERROR_TOO_MANY_MODULES
+214 (0xD6)
+太多動態連結模組會附加至此程式或動態連結模組。
+ERROR_NESTING_NOT_ALLOWED
+215 (0xD7)
+無法巢狀呼叫 LoadModule。
+ERROR_EXE_MACHINE_TYPE_MISMATCH
+216 (0xD8)
+此版本的 %1 與您執行的 Windows 版本不相容。 檢查電腦的系統資訊，然後連絡軟體發行者。
+ERROR_EXE_CANNOT_MODIFY_SIGNED_BINARY
+217 (0xD9)
+映射檔 %1 已簽署，無法修改。
+ERROR_EXE_CANNOT_MODIFY_STRONG_SIGNED_BINARY
+218 (0xDA)
+映射檔 %1 是強式簽署，無法修改。
+ERROR_FILE_CHECKED_OUT
+220 (0xDC)
+此檔案已取出或鎖定，以供其他使用者編輯。
+ERROR_CHECKOUT_REQUIRED
+221 (0xDD)
+必須先取出檔案，才能儲存變更。
+ERROR_BAD_FILE_TYPE
+222 (0xDE)
+已封鎖正在儲存或擷取的檔案類型。
+ERROR_FILE_TOO_LARGE
+223 (0xDF)
+檔案大小超過允許的限制，而且無法儲存。
+ERROR_FORMS_AUTH_REQUIRED
+224 (0xE0)
+拒絕存取。 開啟此位置中的檔案之前，您必須先將網站新增至信任的網站清單、流覽至網站，然後選取自動登入的選項。
+ERROR_VIRUS_INFECTED
+225 (0xE1)
+作業未順利完成，因為檔案包含病毒或潛在的垃圾軟體。
+ERROR_VIRUS_DELETED
+226 (0xE2)
+此檔案包含病毒或潛在的垃圾軟體，而且無法開啟。 由於此病毒或潛在垃圾軟體的本質，檔案已從這個位置移除。
+ERROR_PIPE_LOCAL
+229 (0xE5)
+管道是本機的。
+ERROR_BAD_PIPE
+230 (0xE6)
+管道狀態無效。
+ERROR_PIPE_BUSY
+231 (0xE7)
+所有管道實例都忙碌中。
+ERROR_NO_DATA
+232 (0xE8)
+管道正在關閉。
+ERROR_PIPE_NOT_CONNECTED
+233 (0xE9)
+管道的另一端沒有進程。
+ERROR_MORE_DATA
+234 (0xEA)
+有更多可用的資料。
+ERROR_VC_DISCONNECTED
+240 (0xF0)
+會話已取消。
+ERROR_INVALID_EA_NAME
+254 (0xFE)
+指定的擴充屬性名稱無效。
+ERROR_EA_LIST_INCONSISTENT
+255 (0xFF)
+擴充屬性不一致。
+WAIT_TIMEOUT
+258 (0x102)
+等候作業逾時。
+ERROR_NO_MORE_ITEMS
+259 (0x103)
+沒有其他可用的資料。
+ERROR_CANNOT_COPY
+266 (0x10A)
+無法使用複製函式。
+ERROR_DIRECTORY
+267 (0x10B)
+目錄名稱無效。
+ERROR_EAS_DIDNT_FIT
+275 (0x113)
+擴充屬性不符合緩衝區。
+ERROR_EA_FILE_CORRUPT
+276 (0x114)
+掛接檔案系統上的擴充屬性檔案已損毀。
+ERROR_EA_TABLE_FULL
+277 (0x115)
+擴充屬性資料表檔案已滿。
+ERROR_INVALID_EA_HANDLE
+278 (0x116)
+指定的擴充屬性控制碼無效。
+ERROR_EAS_NOT_SUPPORTED
+282 (0x11A)
+掛接的檔案系統不支援擴充屬性。
+ERROR_NOT_OWNER
+288 (0x120)
+嘗試釋放呼叫端未擁有的 Mutex。
+ERROR_TOO_MANY_POSTS
+298 (0x12A)
+對號志進行太多貼文。
+ERROR_PARTIAL_COPY
+299 (0x12B)
+只有 ReadProcessMemory 或 WriteProcessMemory 要求的一部分已完成。
+ERROR_OPLOCK_NOT_GRANTED
+300 (0x12C)
+oplock 要求遭到拒絕。
+ERROR_INVALID_OPLOCK_PROTOCOL
+301 (0x12D)
+系統收到不正確 oplock 通知。
+ERROR_DISK_TOO_FRAGMENTED
+302 (0x12E)
+磁片區太分散，無法完成此作業。
+ERROR_DELETE_PENDING
+303 (0x12F)
+無法開啟檔案，因為檔案正在進行刪除。
+ERROR_INCOMPATIBLE_WITH_GLOBAL_SHORT_NAME_REGISTRY_SETTING
+304 (0x130)
+由於全域登錄設定，此磁片區上的簡短名稱設定可能無法變更。
+ERROR_SHORT_NAMES_NOT_ENABLED_ON_VOLUME
+305 (0x131)
+此磁片區上未啟用簡短名稱。
+ERROR_SECURITY_STREAM_IS_INCONSISTENT
+306 (0x132)
+指定磁片區的安全性資料流程處於不一致的狀態。 請在磁片區上執行 CHKDSK。
+ERROR_INVALID_LOCK_RANGE
+307 (0x133)
+因為位元組範圍無效，所以無法處理要求的檔案鎖定作業。
+ERROR_IMAGE_SUBSYSTEM_NOT_PRESENT
+308 (0x134)
+不支援映射類型的子系統不存在。
+ERROR_NOTIFICATION_GUID_ALREADY_DEFINED
+309 (0x135)
+指定的檔案已經有與其相關聯的通知 GUID。
+ERROR_INVALID_EXCEPTION_HANDLER
+310 (0x136)
+偵測到不正確例外狀況處理常式常式。
+ERROR_DUPLICATE_PRIVILEGES
+311 (0x137)
+已為權杖指定重複的許可權。
+ERROR_NO_RANGES_PROCESSED
+312 (0x138)
+無法處理指定作業的範圍。
+ERROR_NOT_ALLOWED_ON_SYSTEM_FILE
+313 (0x139)
+檔案系統內部檔案上不允許作業。
+ERROR_DISK_RESOURCES_EXHAUSTED
+314 (0x13A)
+此磁片的實體資源已耗盡。
+ERROR_INVALID_TOKEN
+315 (0x13B)
+代表資料的權杖無效。
+ERROR_DEVICE_FEATURE_NOT_SUPPORTED
+316 (0x13C)
+裝置不支援命令功能。
+ERROR_MR_MID_NOT_FOUND
+317 (0x13D)
+系統在 %2 的訊息檔案中找不到訊息編號 0x%1 的訊息正文。
+ERROR_SCOPE_NOT_FOUND
+318 (0x13E)
+找不到指定的範圍。
+ERROR_UNDEFINED_SCOPE
+319 (0x13F)
+目的電腦上未定義指定的中央存取原則。
+ERROR_INVALID_CAP
+320 (0x140)
+從 Active Directory 取得的中央存取原則無效。
+ERROR_DEVICE_UNREACHABLE
+321 (0x141)
+裝置無法連線。
+ERROR_DEVICE_NO_RESOURCES
+322 (0x142)
+目標裝置的資源不足，無法完成作業。
+ERROR_DATA_CHECKSUM_ERROR
+323 (0x143)
+發生資料完整性總和檢查碼錯誤。 檔案資料流程中的資料已損毀。
+ERROR_INTERMIXED_KERNEL_EA_OPERATION
+324 (0x144)
+嘗試在相同的作業中同時修改 KERNEL 和一般擴充屬性 (EA) 。
+ERROR_FILE_LEVEL_TRIM_NOT_SUPPORTED
+326 (0x146)
+裝置不支援檔案層級 TRIM。
+ERROR_OFFSET_ALIGNMENT_VIOLATION
+327 (0x147)
+命令指定的資料位移未對齊裝置的資料細微性/對齊方式。
+ERROR_INVALID_FIELD_IN_PARAMETER_LIST
+328 (0x148)
+命令在其參數清單中指定了不正確欄位。
+ERROR_OPERATION_IN_PROGRESS
+329 (0x149)
+裝置目前正在進行作業。
+ERROR_BAD_DEVICE_PATH
+330 (0x14A)
+嘗試透過目標裝置的無效路徑將命令向下傳送。
+ERROR_TOO_MANY_DESCRIPTORS
+331 (0x14B)
+命令指定了一些描述項，超過裝置所支援的最大描述項。
+ERROR_SCRUB_DATA_DISABLED
+332 (0x14C)
+指定的檔案上已停用清除。
+ERROR_NOT_REDUNDANT_STORAGE
+333 (0x14D)
+儲存體裝置不提供備援。
+ERROR_RESIDENT_FILE_NOT_SUPPORTED
+334 (0x14E)
+常駐檔案不支援作業。
+ERROR_COMPRESSED_FILE_NOT_SUPPORTED
+335 (0x14F)
+壓縮檔不支援作業。
+ERROR_DIRECTORY_NOT_SUPPORTED
+336 (0x150)
+目錄不支援作業。
+ERROR_NOT_READ_FROM_COPY
+337 (0x151)
+無法讀取所要求資料的指定複本。
+ERROR_FAIL_NOACTION_REBOOT
+350 (0x15E)
+不需要採取任何動作，因為系統重新開機。
+ERROR_FAIL_SHUTDOWN
+351 (0x15F)
+關機作業失敗。
+ERROR_FAIL_RESTART
+352 (0x160)
+重新開機作業失敗。
+ERROR_MAX_SESSIONS_REACHED
+353 (0x161)
+已達到會話數目上限。
+ERROR_THREAD_MODE_ALREADY_BACKGROUND
+400 (0x190)
+執行緒已經在背景處理模式中。
+ERROR_THREAD_MODE_NOT_BACKGROUND
+401 (0x191)
+執行緒不在背景處理模式中。
+ERROR_PROCESS_MODE_ALREADY_BACKGROUND
+402 (0x192)
+進程已經在背景處理模式中。
+ERROR_PROCESS_MODE_NOT_BACKGROUND
+403 (0x193)
+進程不在背景處理模式中。
+ERROR_INVALID_ADDRESS
+487 (0x1E7)
+嘗試存取不正確位址。
+ERROR_USER_PROFILE_LOAD
+500 (0x1F4)
+無法載入使用者設定檔。
+ERROR_ARITHMETIC_OVERFLOW
+534 (0x216)
+算術結果超過 32 位。
+ERROR_PIPE_CONNECTED
+535 (0x217)
+管道的另一端有一個進程。
+ERROR_PIPE_LISTENING
+536 (0x218)
+等候進程開啟管道的另一端。
+ERROR_VERIFIER_STOP
+537 (0x219)
+應用程式驗證程式在目前進程中發現錯誤。
+ERROR_ABIOS_ERROR
+538 (0x21A)
+ABIOS 子系統發生錯誤。
+ERROR_WX86_WARNING
+539 (0x21B)
+WX86 子系統中發生警告。
+ERROR_WX86_ERROR
+540 (0x21C)
+WX86 子系統發生錯誤。
+ERROR_TIMER_NOT_CANCELED
+541 (0x21D)
+嘗試取消或設定具有相關聯 APC 的計時器，而主旨執行緒不是原本使用相關聯 APC 常式設定計時器的執行緒。
+ERROR_UNWIND
+542 (0x21E)
+回溯例外狀況程式碼。
+ERROR_BAD_STACK
+543 (0x21F)
+回溯作業期間遇到無效或未對齊的堆疊。
+ERROR_INVALID_UNWIND_TARGET
+544 (0x220)
+回溯作業期間遇到不正確回溯目標。
+ERROR_INVALID_PORT_ATTRIBUTES
+545 (0x221)
+指定給 NtCreatePort 的物件屬性無效，或指定給 NtConnectPort 的無效埠屬性
+ERROR_PORT_MESSAGE_TOO_LONG
+546 (0x222)
+傳遞至 NtRequestPort 或 NtRequestWaitReplyPort 的訊息長度超過埠允許的最大訊息長度。
+ERROR_INVALID_QUOTA_LOWER
+547 (0x223)
+嘗試降低低於目前使用量的配額限制。
+ERROR_DEVICE_ALREADY_ATTACHED
+548 (0x224)
+嘗試連接到已連結至另一部裝置的裝置。
+ERROR_INSTRUCTION_MISALIGNMENT
+549 (0x225)
+嘗試在未對齊的位址上執行指令，而且主機系統不支援未簽署的指令參考。
+ERROR_PROFILING_NOT_STARTED
+550 (0x226)
+未啟動分析。
+ERROR_PROFILING_NOT_STOPPED
+551 (0x227)
+分析未停止。
+ERROR_COULD_NOT_INTERPRET
+552 (0x228)
+傳遞的 ACL 未包含最低必要資訊。
+ERROR_PROFILING_AT_LIMIT
+553 (0x229)
+作用中分析物件的數目上限，而且無法啟動更多物件。
+ERROR_CANT_WAIT
+554 (0x22A)
+用來指出作業在未封鎖 I/O 的情況下無法繼續。
+ERROR_CANT_TERMINATE_SELF
+555 (0x22B)
+表示執行緒預設嘗試以 Null) 終止本身， (稱為 NtTerminateThread，而且它是目前進程中的最後一個執行緒。
+ERROR_UNEXPECTED_MM_CREATE_ERR
+556 (0x22C)
+如果傳回未定義于標準 FsRtl 篩選準則中的 MM 錯誤，則會轉換成下列其中一個保證在篩選準則中的錯誤。 不過，在此情況下，篩選準則會正確處理例外狀況。
+ERROR_UNEXPECTED_MM_MAP_ERROR
+557 (0x22D)
+如果傳回未定義于標準 FsRtl 篩選準則中的 MM 錯誤，則會轉換成下列其中一個保證在篩選準則中的錯誤。 不過，在此情況下，篩選準則會正確處理例外狀況。
+ERROR_UNEXPECTED_MM_EXTEND_ERR
+558 (0x22E)
+如果傳回未定義于標準 FsRtl 篩選準則中的 MM 錯誤，則會轉換成下列其中一個保證在篩選準則中的錯誤。 不過，在此情況下，篩選準則會正確處理例外狀況。
+ERROR_BAD_FUNCTION_TABLE
+559 (0x22F)
+回溯作業期間遇到格式不正確的函式資料表。
+ERROR_NO_GUID_TRANSLATION
+560 (0x230)
+表示嘗試將保護指派給檔案系統檔案或目錄，且安全性描述元中的其中一個 SID 無法轉譯成可由檔案系統儲存的 GUID。 這會導致保護嘗試失敗，這可能會導致檔案建立嘗試失敗。
+ERROR_INVALID_LDT_SIZE
+561 (0x231)
+表示嘗試藉由設定 LDT 的大小來成長 LDT，或大小不是偶數的選取器。
+ERROR_INVALID_LDT_OFFSET
+563 (0x233)
+表示 LDT 資訊的起始值不是選取器大小的整數倍數。
+ERROR_INVALID_LDT_DESCRIPTOR
+564 (0x234)
+表示使用者在嘗試設定 Ldt 描述元時提供了不正確描述元。
+ERROR_TOO_MANY_THREADS
+565 (0x235)
+表示進程有太多執行緒無法執行要求的動作。 例如，只有在進程具有零或一個執行緒時，才能執行主要權杖指派。
+ERROR_THREAD_NOT_IN_PROCESS
+566 (0x236)
+嘗試在特定進程內的執行緒上操作，但指定的執行緒不在指定的進程中。
+ERROR_PAGEFILE_QUOTA_EXCEEDED
+567 (0x237)
+已超過頁面檔案配額。
+ERROR_LOGON_SERVER_CONFLICT
+568 (0x238)
+Netlogon 服務無法啟動，因為網域中執行的另一個 Netlogon 服務與指定的角色衝突。
+ERROR_SYNCHRONIZATION_REQUIRED
+569 (0x239)
+Windows Server 上的 SAM 資料庫與網域控制站上的複本大幅不同。 需要完整的同步處理。
+ERROR_NET_OPEN_FAILED
+570 (0x23A)
+NtCreateFile API 失敗。 此錯誤不應該傳回給應用程式，這是 Windows Lan Manager 重新導向器在其內部錯誤對應常式中使用的預留位置。
+ERROR_IO_PRIVILEGE_FAILED
+571 (0x23B)
+{許可權失敗}無法變更進程的 I/O 許可權。
+ERROR_CONTROL_C_EXIT
+572 (0x23C)
+{Application Exit by CTRL+C}應用程式因 CTRL+C 而終止。
+ERROR_MISSING_SYSTEMFILE
+573 (0x23D)
+{遺漏系統檔案}必要的系統檔案 %hs 不正確或遺失。
+ERROR_UNHANDLED_EXCEPTION
+574 (0x23E)
+{應用程式錯誤}應用程式在位置 0x%08lx 的應用程式中發生例外狀況 %s (0x%08lx) 。
+ERROR_APP_INIT_FAILURE
+575 (0x23F)
+{應用程式錯誤}應用程式無法正確啟動 (0x%lx) 。 按一下 [確定] 以關閉應用程式。
+ERROR_PAGEFILE_CREATE_FAILED
+576 (0x240)
+{無法建立分頁檔案}建立分頁檔案 %hs 失敗， (%lx) 。 要求的大小為 %ld。
+ERROR_INVALID_IMAGE_HASH
+577 (0x241)
+Windows 無法驗證此檔案的數位簽章。 最近的硬體或軟體變更可能已安裝未正確或損毀的檔案，或可能是來自未知來源的惡意軟體。
+ERROR_NO_PAGEFILE
+578 (0x242)
+{未指定分頁檔案}系統組態中未指定任何分頁檔案。
+ERROR_ILLEGAL_FLOAT_CONTEXT
+579 (0x243)
+{EXCEPTION}實際模式應用程式發出浮點指令和浮點硬體不存在。
+ERROR_NO_EVENT_PAIR
+580 (0x244)
+事件配對同步處理作業是使用執行緒特定的用戶端/伺服器事件配對物件來執行，但沒有任何事件配對物件與執行緒相關聯。
+ERROR_DOMAIN_CTRLR_CONFIG_ERROR
+581 (0x245)
+Windows Server 的設定不正確。
+ERROR_ILLEGAL_CHARACTER
+582 (0x246)
+遇到不合法的字元。 對於多位元組字元集，這包括前置位元組，不含後續的尾端位元組。 針對 Unicode 字元集，這包括字元0xFFFF和0xFFFE。
+ERROR_UNDEFINED_CHARACTER
+583 (0x247)
+Unicode 字元未定義于安裝在系統上的 Unicode 字元集中。
+ERROR_FLOPPY_VOLUME
+584 (0x248)
+無法在磁碟片上建立分頁檔案。
+ERROR_BIOS_FAILED_TO_CONNECT_INTERRUPT
+585 (0x249)
+系統 BIOS 無法將系統中斷連線到裝置所連接的裝置或匯流排。
+ERROR_BACKUP_CONTROLLER
+586 (0x24A)
+只有網域的主要網域控制站才允許此作業。
+ERROR_MUTANT_LIMIT_EXCEEDED
+587 (0x24B)
+嘗試取得變動，使其最大計數已超過。
+ERROR_FS_DRIVER_REQUIRED
+588 (0x24C)
+已存取磁片區，需要檔案系統驅動程式但尚未載入。
+ERROR_CANNOT_LOAD_REGISTRY_FILE
+589 (0x24D)
+{登錄檔案失敗}登錄無法載入 hive (檔案) ： %hs 或其記錄檔或替代專案。 它已損毀、不存在或無法寫入。
+ERROR_DEBUG_ATTACH_FAILED
+590 (0x24E)
+{ DebugActiveProcess中未預期的失敗}處理 DebugActiveProcess API 要求時發生非預期的失敗。 您可以選擇 [確定] 來終止進程，或選擇 [取消] 忽略錯誤。
+ERROR_SYSTEM_PROCESS_TERMINATED
+591 (0x24F)
+{嚴重系統錯誤}%hs 系統進程意外終止，狀態為 0x%08x (0x%08x 0x%08x) 。 系統已關閉。
+ERROR_DATA_NOT_ACCEPTED
+592 (0x250)
+{資料未接受}TDI 用戶端無法在指示期間處理收到的資料。
+ERROR_VDM_HARD_ERROR
+593 (0x251)
+NTVDM 發生硬式錯誤。
+ERROR_DRIVER_CANCEL_TIMEOUT
+594 (0x252)
+{取消逾時}驅動程式 %hs 無法在分配的時間內完成已取消的 I/O 要求。
+ERROR_REPLY_MESSAGE_MISMATCH
+595 (0x253)
+{回復訊息不符}嘗試回復 LPC 訊息，但訊息中用戶端識別碼指定的執行緒未等候該訊息。
+ERROR_LOST_WRITEBEHIND_DATA
+596 (0x254)
+{延遲寫入失敗}Windows 無法儲存檔案 %hs 的所有資料。 資料已遺失。 此錯誤可能是因為電腦硬體或網路連線失敗所造成。 請嘗試在其他位置儲存此檔案。
+ERROR_CLIENT_SERVER_PARAMETERS_INVALID
+597 (0x255)
+參數 (傳遞至用戶端/伺服器共用記憶體視窗中伺服器) 無效。 太多資料可能已放入共用記憶體視窗中。
+ERROR_NOT_TINY_STREAM
+598 (0x256)
+資料流程不是小型資料流程。
+ERROR_STACK_OVERFLOW_READ
+599 (0x257)
+要求必須由堆疊溢位程式碼處理。
+ERROR_CONVERT_TO_LARGE
+600 (0x258)
+內部 OFS 狀態碼，指出如何處理配置作業。 在移動內含 onode 之後重試，或範圍資料流程轉換成大型資料流程。
+ERROR_FOUND_OUT_OF_SCOPE
+601 (0x259)
+嘗試尋找物件在磁片區上找到識別碼相符的物件，但它不是用於作業的控制碼範圍。
+ERROR_ALLOCATE_BUCKET
+602 (0x25A)
+貯體陣列必須成長。 執行此動作之後重試交易。
+ERROR_MARSHALL_OVERFLOW
+603 (0x25B)
+使用者/核心封送處理緩衝區已溢位。
+ERROR_INVALID_VARIANT
+604 (0x25C)
+提供的變體結構包含不正確資料。
+ERROR_BAD_COMPRESSION_BUFFER
+605 (0x25D)
+指定的緩衝區包含格式不正確的資料。
+ERROR_AUDIT_FAILED
+606 (0x25E)
+{稽核失敗}嘗試產生安全性稽核失敗。
+ERROR_TIMER_RESOLUTION_NOT_SET
+607 (0x25F)
+目前進程先前未設定計時器解析度。
+ERROR_INSUFFICIENT_LOGON_INFO
+608 (0x260)
+帳戶資訊不足，無法登入。
+ERROR_BAD_DLL_ENTRYPOINT
+609 (0x261)
+{不正確 DLL 進入點}動態連結程式庫 %hs 未正確寫入。 堆疊指標已處於不一致的狀態。 進入點應該宣告為 WINAPI 或 STDCALL。 選取 [是] 以讓 DLL 載入失敗。 選取 [否] 繼續執行。 選取 [否] 可能會導致應用程式運作不正確。
+ERROR_BAD_SERVICE_ENTRYPOINT
+610 (0x262)
+{不正確服務回呼進入點}%hs 服務未正確寫入。 堆疊指標已處於不一致的狀態。 回呼進入點應該宣告為 WINAPI 或 STDCALL。 選取 [確定] 會導致服務繼續作業。 不過，服務進程可能會運作不正確。
+ERROR_IP_ADDRESS_CONFLICT1
+611 (0x263)
+網路上另一個系統發生 IP 位址衝突。
+ERROR_IP_ADDRESS_CONFLICT2
+612 (0x264)
+網路上另一個系統發生 IP 位址衝突。
+ERROR_REGISTRY_QUOTA_LIMIT
+613 (0x265)
+{登錄空間不足}系統已達到登錄系統部分允許的大小上限。 將會忽略其他儲存體要求。
+ERROR_NO_CALLBACK_ACTIVE
+614 (0x266)
+當沒有使用中回呼時，無法執行回呼傳回系統服務。
+ERROR_PWD_TOO_SHORT
+615 (0x267)
+提供的密碼太短，無法符合使用者帳戶的原則。 請選擇較長的密碼。
+ERROR_PWD_TOO_RECENT
+616 (0x268)
+使用者帳戶的原則不允許您太頻繁地變更密碼。 這是為了防止使用者變更回熟悉但可能發現的密碼。 如果您覺得密碼已遭入侵，請立即連絡您的系統管理員，以指派新的密碼。
+ERROR_PWD_HISTORY_CONFLICT
+617 (0x269)
+您嘗試將密碼變更為過去使用的密碼。 使用者帳戶的原則不允許這樣做。 請選取您先前未使用的密碼。
+ERROR_UNSUPPORTED_COMPRESSION
+618 (0x26A)
+不支援指定的壓縮格式。
+ERROR_INVALID_HW_PROFILE
+619 (0x26B)
+指定的硬體設定檔群組態無效。
+ERROR_INVALID_PLUGPLAY_DEVICE_PATH
+620 (0x26C)
+指定的隨插即用登錄裝置路徑無效。
+ERROR_QUOTA_LIST_INCONSISTENT
+621 (0x26D)
+指定的配額清單在內部與其描述項不一致。
+ERROR_EVALUATION_EXPIRATION
+622 (0x26E)
+{Windows 評估通知}此 Windows 安裝的評估期間已過期。 此系統會在 1 小時內關閉。 若要還原此 Windows 安裝的存取權，請使用此產品的授權發行版本升級此安裝。
+ERROR_ILLEGAL_DLL_RELOCATION
+623 (0x26F)
+{不合法的系統 DLL 重新配置}系統 DLL %hs 已重新放置於記憶體中。 應用程式將無法正常執行。 重新配置發生的原因是 DLL %hs 佔用了保留給 Windows 系統 DLL 的位址範圍。 提供 DLL 的廠商應該連絡新的 DLL。
+ERROR_DLL_INIT_FAILED_LOGOFF
+624 (0x270)
+{DLL 初始化失敗}應用程式無法初始化，因為視窗月臺正在關閉。
+ERROR_VALIDATE_CONTINUE
+625 (0x271)
+驗證程式必須繼續進行下一個步驟。
+ERROR_NO_MORE_MATCHES
+626 (0x272)
+目前索引列舉沒有任何相符專案。
+ERROR_RANGE_LIST_CONFLICT
+627 (0x273)
+因為發生衝突，所以無法將範圍新增至範圍清單。
+ERROR_SERVER_SID_MISMATCH
+628 (0x274)
+伺服器進程在 SID 下執行，與用戶端所需的 SID 不同。
+ERROR_CANT_ENABLE_DENY_ONLY
+629 (0x275)
+無法啟用標示為只用于拒絕的群組。
+ERROR_FLOAT_MULTIPLE_FAULTS
+630 (0x276)
+{EXCEPTION}多個浮點錯誤。
+ERROR_FLOAT_MULTIPLE_TRAPS
+631 (0x277)
+{EXCEPTION}多個浮點陷阱。
+ERROR_NOINTERFACE
+632 (0x278)
+不支援要求的介面。
+ERROR_DRIVER_FAILED_SLEEP
+633 (0x279)
+{系統待命失敗}驅動程式 %hs 不支援待命模式。 更新此驅動程式可能會讓系統進入待命模式。
+ERROR_CORRUPT_SYSTEM_FILE
+634 (0x27A)
+系統檔案 %1 已損毀，並已取代。
+ERROR_COMMITMENT_MINIMUM
+635 (0x27B)
+{虛擬記憶體最小太低}您的系統在虛擬記憶體上不足。 Windows 正在增加虛擬記憶體分頁檔案的大小。 在此程式期間，可能會拒絕某些應用程式的記憶體要求。 如需詳細資訊，請參閱說明。
+ERROR_PNP_RESTART_ENUMERATION
+636 (0x27C)
+已移除裝置，因此必須重新開機列舉。
+ERROR_SYSTEM_IMAGE_BAD_SIGNATURE
+637 (0x27D)
+{嚴重系統錯誤}系統映射 %s 未正確簽署。 檔案已取代為已簽署的檔案。 系統已關閉。
+ERROR_PNP_REBOOT_REQUIRED
+638 (0x27E)
+裝置不會在重新開機的情況下啟動。
+ERROR_INSUFFICIENT_POWER
+639 (0x27F)
+沒有足夠的能力來完成要求的作業。
+ERROR_MULTIPLE_FAULT_VIOLATION
+640 (0x280)
+ERROR_MULTIPLE_FAULT_VIOLATION
+ERROR_SYSTEM_SHUTDOWN
+641 (0x281)
+系統正在關閉。
+ERROR_PORT_NOT_SET
+642 (0x282)
+嘗試移除 DebugPort 的進程，但埠尚未與進程相關聯。
+ERROR_DS_VERSION_CHECK_FAILURE
+643 (0x283)
+此版本的 Windows 與目錄樹系、網域或網域控制站的行為版本不相容。
+ERROR_RANGE_NOT_FOUND
+644 (0x284)
+在範圍清單中找不到指定的範圍。
+ERROR_NOT_SAFE_MODE_DRIVER
+646 (0x286)
+驅動程式未載入，因為系統正在開機進入安全模式。
+ERROR_FAILED_DRIVER_ENTRY
+647 (0x287)
+驅動程式未載入，因為它無法進行初始化呼叫。
+ERROR_DEVICE_ENUMERATION_ERROR
+648 (0x288)
+「%hs」 在套用電源或讀取裝置設定時發生錯誤。 這可能是因為硬體失敗或連線不佳所造成。
+ERROR_MOUNT_POINT_NOT_RESOLVED
+649 (0x289)
+建立作業失敗，因為名稱至少包含一個掛接點，該掛接點會解析為未連接指定裝置物件的磁片區。
+ERROR_INVALID_DEVICE_OBJECT_PARAMETER
+650 (0x28A)
+device 物件參數不是有效的裝置物件，或未附加至檔案名所指定的磁片區。
+ERROR_MCA_OCCURED
+651 (0x28B)
+發生電腦檢查錯誤。 請檢查系統事件記錄檔以取得其他資訊。
+ERROR_DRIVER_DATABASE_ERROR
+652 (0x28C)
+處理驅動程式資料庫時發生錯誤 [%2]。
+ERROR_SYSTEM_HIVE_TOO_LARGE
+653 (0x28D)
+系統 Hive 大小已超過其限制。
+ERROR_DRIVER_FAILED_PRIOR_UNLOAD
+654 (0x28E)
+無法載入驅動程式，因為舊版的驅動程式仍在記憶體中。
+ERROR_VOLSNAP_PREPARE_HIBERNATE
+655 (0x28F)
+{磁片區陰影複製服務}請稍候磁片區陰影複製服務準備磁片區 %hs 以進行休眠。
+ERROR_HIBERNATION_FAILURE
+656 (0x290)
+系統無法休眠 (錯誤碼為 %hs) 。 休眠將會停用，直到系統重新開機為止。
+ERROR_PWD_TOO_LONG
+657 (0x291)
+提供的密碼太長，無法符合使用者帳戶的原則。 請選擇較短的密碼。
+ERROR_FILE_SYSTEM_LIMITATION
+665 (0x299)
+無法完成要求的作業，因為檔案系統有限制。
+ERROR_ASSERTION_FAILURE
+668 (0x29C)
+已發生判斷提示失敗。
+ERROR_ACPI_ERROR
+669 (0x29D)
+ACPI 子系統發生錯誤。
+ERROR_WOW_ASSERTION
+670 (0x29E)
+WOW 判斷提示錯誤。
+ERROR_PNP_BAD_MPS_TABLE
+671 (0x29F)
+系統 BIOS MPS 資料表中遺漏裝置。 將不會使用此裝置。 請連絡您的系統廠商以取得系統 BIOS 更新。
+ERROR_PNP_TRANSLATION_FAILED
+672 (0x2A0)
+翻譯工具無法翻譯資源。
+ERROR_PNP_IRQ_TRANSLATION_FAILED
+673 (0x2A1)
+IRQ 翻譯工具無法翻譯資源。
+ERROR_PNP_INVALID_ID
+674 (0x2A2)
+驅動程式 %2 傳回子裝置的識別碼無效， (%3) 。
+ERROR_WAKE_SYSTEM_DEBUGGER
+675 (0x2A3)
+{核心偵錯工具 Awakened}系統偵錯工具被中斷所喚醒。
+ERROR_HANDLES_CLOSED
+676 (0x2A4)
+{控制碼已關閉}物件的控制碼已因為要求的作業而自動關閉。
+ERROR_EXTRANEOUS_INFORMATION
+677 (0x2A5)
+{太多資訊}指定的存取控制清單 (ACL) 包含比預期更多的資訊。
+ERROR_RXACT_COMMIT_NECESSARY
+678 (0x2A6)
+這個警告層級狀態表示登錄子樹狀結構已存在交易狀態，但先前已中止交易認可。 認可尚未完成，但尚未回復任一 (，因此) 如有需要，仍可認可。
+ERROR_MEDIA_CHECK
+679 (0x2A7)
+{媒體已變更}媒體可能已變更。
+ERROR_GUID_SUBSTITUTION_MADE
+680 (0x2A8)
+{GUID 替代}在將全域識別碼 (GUID) 轉譯為 Windows 安全性識別碼 (SID) 期間，找不到系統管理定義的 GUID 前置詞。 已使用替代前置詞，這不會危害系統安全性。 不過，這可能會提供比預期更嚴格的存取。
+ERROR_STOPPED_ON_SYMLINK
+681 (0x2A9)
+建立作業在到達符號連結之後停止。
+ERROR_LONGJUMP
+682 (0x2AA)
+長時間跳躍已執行。
+ERROR_PLUGPLAY_QUERY_VETOED
+683 (0x2AB)
+隨插即用查詢作業未成功。
+ERROR_UNWIND_CONSOLIDATE
+684 (0x2AC)
+已執行框架匯總。
+ERROR_REGISTRY_HIVE_RECOVERED
+685 (0x2AD)
+{Registry Hive Recovered}登錄區 (檔案) ： %hs 已損毀，且已復原。 某些資料可能已遺失。
+ERROR_DLL_MIGHT_BE_INSECURE
+686 (0x2AE)
+應用程式嘗試從模組 %hs 執行可執行檔程式碼。 這可能不安全。 替代方法 %hs 可供使用。 應用程式是否應該使用安全模組 %hs？
+ERROR_DLL_MIGHT_BE_INCOMPATIBLE
+687 (0x2AF)
+應用程式正在從模組 %hs 載入可執行檔程式碼。 這很安全，但可能與舊版作業系統不相容。 替代方法 %hs 可供使用。 應用程式是否應該使用安全模組 %hs？
+ERROR_DBG_EXCEPTION_NOT_HANDLED
+688 (0x2B0)
+偵錯工具未處理例外狀況。
+ERROR_DBG_REPLY_LATER
+689 (0x2B1)
+偵錯工具稍後會回復。
+ERROR_DBG_UNABLE_TO_PROVIDE_HANDLE
+690 (0x2B2)
+偵錯工具無法提供控制碼。
+ERROR_DBG_TERMINATE_THREAD
+691 (0x2B3)
+偵錯工具終止的執行緒。
+ERROR_DBG_TERMINATE_PROCESS
+692 (0x2B4)
+偵錯工具終止的進程。
+ERROR_DBG_CONTROL_C
+693 (0x2B5)
+偵錯工具取得控制項 C。
+ERROR_DBG_PRINTEXCEPTION_C
+694 (0x2B6)
+偵錯工具列印控制項 C 上的例外狀況。
+ERROR_DBG_RIPEXCEPTION
+695 (0x2B7)
+偵錯工具收到 RIP 例外狀況。
+ERROR_DBG_CONTROL_BREAK
+696 (0x2B8)
+偵錯工具收到控制中斷。
+ERROR_DBG_COMMAND_EXCEPTION
+697 (0x2B9)
+偵錯工具命令通訊例外狀況。
+ERROR_OBJECT_NAME_EXISTS
+698 (0x2BA)
+{Object Exists}嘗試建立物件且物件名稱已經存在。
+ERROR_THREAD_WAS_SUSPENDED
+699 (0x2BB)
+{執行緒暫止}執行緒暫停時發生執行緒終止。 執行緒已繼續，並繼續進行終止。
+ERROR_IMAGE_NOT_AT_BASE
+700 (0x2BC)
+{Image Relocated}影像檔無法對應到影像檔中指定的位址。 本機修正必須在此映射上執行。
+ERROR_RXACT_STATE_CREATED
+701 (0x2BD)
+這個參考層級狀態表示指定的登錄子樹狀結構交易狀態尚未存在且必須建立。
+ERROR_SEGMENT_NOTIFICATION
+702 (0x2BE)
+{區段載入}虛擬 DOS 電腦 (VDM) 正在載入、卸載或移動 MS-DOS 或 Win16 程式區段映射。 引發例外狀況，讓偵錯工具可以在這些 16 位區段內載入、卸載或追蹤符號和中斷點。
+ERROR_BAD_CURRENT_DIRECTORY
+703 (0x2BF)
+{不正確目前目錄}進程無法切換至啟動目前目錄 %hs。 選取 [確定] 將目前目錄設定為 %hs，或選取 [取消] 結束。
+ERROR_FT_READ_RECOVERY_FROM_BACKUP
+704 (0x2C0)
+{備援讀取}為了滿足讀取要求，NT 容錯檔案系統已成功從備援複本讀取要求的資料。 這是因為檔案系統在容錯磁片區的成員上發生失敗，但無法重新指派裝置失敗區域。
+ERROR_FT_WRITE_RECOVERY
+705 (0x2C1)
+{備援寫入}為了滿足寫入要求，NT 容錯檔案系統已成功撰寫資訊的備援複本。 這是因為檔案系統在容錯磁片區的成員上發生失敗，但無法重新指派裝置失敗區域。
+ERROR_IMAGE_MACHINE_TYPE_MISMATCH
+706 (0x2C2)
+{機器類型不符}映射檔 %hs 有效，但適用于目前電腦以外的電腦類型。 選取 [確定] 繼續，或選取 [取消] 以使 DLL 載入失敗。
+ERROR_RECEIVE_PARTIAL
+707 (0x2C3)
+{部分資料已接收}網路傳輸會將部分資料傳回至其用戶端。 其餘的資料稍後將會傳送。
+ERROR_RECEIVE_EXPEDITED
+708 (0x2C4)
+{已接收加速資料}網路傳輸會將資料傳回至遠端系統標示為加速的用戶端。
+ERROR_RECEIVE_PARTIAL_EXPEDITED
+709 (0x2C5)
+{已收到部分加速資料}網路傳輸會將部分資料傳回至其用戶端，且此資料已由遠端系統標示為加速。 其餘的資料稍後將會傳送。
+ERROR_EVENT_DONE
+710 (0x2C6)
+{TDI 事件完成}TDI 指示已順利完成。
+ERROR_EVENT_PENDING
+711 (0x2C7)
+{TDI 事件暫止}TDI 指示已進入擱置狀態。
+ERROR_CHECKING_FILE_SYSTEM
+712 (0x2C8)
+檢查 %wZ 上的檔案系統。
+ERROR_FATAL_APP_EXIT
+713 (0x2C9)
+{嚴重應用程式結束} %hs。
+ERROR_PREDEFINED_HANDLE
+714 (0x2CA)
+指定的登錄機碼是由預先定義的控制碼所參考。
+ERROR_WAS_UNLOCKED
+715 (0x2CB)
+{頁面解除鎖定}鎖定頁面的頁面保護已變更為 「沒有存取權」，且頁面已從記憶體和進程解除鎖定。
+ERROR_SERVICE_NOTIFICATION
+716 (0x2CC)
+%hs
+ERROR_WAS_LOCKED
+717 (0x2CD)
+{頁面鎖定}要鎖定的其中一個頁面已經鎖定。
+ERROR_LOG_HARD_ERROR
+718 (0x2CE)
+應用程式快顯： %1 ： %2
+ERROR_ALREADY_WIN32
+719 (0x2CF)
+ERROR_ALREADY_WIN32
+ERROR_IMAGE_MACHINE_TYPE_MISMATCH_EXE
+720 (0x2D0)
+{機器類型不符}映射檔 %hs 有效，但適用于目前電腦以外的電腦類型。
+ERROR_NO_YIELD_PERFORMED
+721 (0x2D1)
+已執行 yield 執行，且沒有線程可供執行。
+ERROR_TIMER_RESUME_IGNORED
+722 (0x2D2)
+已忽略計時器 API 的可繼續旗標。
+ERROR_ARBITRATION_UNHANDLED
+723 (0x2D3)
+仲裁者已將這些資源的仲裁延後至其父系。
+ERROR_CARDBUS_NOT_SUPPORTED
+724 (0x2D4)
+因為 「%hs」 上的設定錯誤，所以無法啟動插入的 CardBus 裝置。
+ERROR_MP_PROCESSOR_MISMATCH
+725 (0x2D5)
+此多處理器系統中的 CPU 並非所有相同的修訂層級。 若要使用所有處理器，作業系統會將本身限制為系統中最不具功能處理器的功能。 如果此系統發生問題，請連絡 CPU 製造商，以查看是否支援此處理器混合。
+ERROR_HIBERNATED
+726 (0x2D6)
+系統進入休眠狀態。
+ERROR_RESUME_HIBERNATION
+727 (0x2D7)
+系統已從休眠狀態繼續。
+ERROR_FIRMWARE_UPDATED
+728 (0x2D8)
+Windows 偵測到系統韌體 (BIOS) 已更新 [先前的韌體日期 = %2，目前的韌體日期 %3]。
+ERROR_DRIVERS_LEAKING_LOCKED_PAGES
+729 (0x2D9)
+設備磁碟機遺失鎖定的 I/O 頁面，導致系統降低。 系統已自動啟用追蹤程式碼，以嘗試並攔截推斷。
+ERROR_WAKE_SYSTEM
+730 (0x2DA)
+系統已喚醒。
+ERROR_WAIT_1
+731 (0x2DB)
+ERROR_WAIT_1
+ERROR_WAIT_2
+732 (0x2DC)
+ERROR_WAIT_2
+ERROR_WAIT_3
+733 (0x2DD)
+ERROR_WAIT_3
+ERROR_WAIT_63
+734 (0x2DE)
+ERROR_WAIT_63
+ERROR_ABANDONED_WAIT_0
+735 (0x2DF)
+ERROR_ABANDONED_WAIT_0
+ERROR_ABANDONED_WAIT_63
+736 (0x2E0)
+ERROR_ABANDONED_WAIT_63
+ERROR_USER_APC
+737 (0x2E1)
+ERROR_USER_APC
+ERROR_KERNEL_APC
+738 (0x2E2)
+ERROR_KERNEL_APC
+ERROR_ALERTED
+739 (0x2E3)
+ERROR_ALERTED
+ERROR_ELE加值稅ION_REQUIRED
+740 (0x2E4)
+要求的作業需要提高許可權。
+ERROR_REPARSE
+741 (0x2E5)
+重新分析應該由物件管理員執行，因為檔案名導致符號連結。
+ERROR_OPLOCK_BREAK_IN_PROGRESS
+742 (0x2E6)
+在進行 oplock 中斷時，開啟/建立作業已完成。
+ERROR_VOLUME_MOUNTED
+743 (0x2E7)
+檔案系統已掛接新的磁片區。
+ERROR_RXACT_COMMITTED
+744 (0x2E8)
+此成功層級狀態表示登錄子樹狀結構已存在交易狀態，但先前已中止交易認可。 認可現在已完成。
+ERROR_NOTIFY_CLEANUP
+745 (0x2E9)
+這表示因為關閉發出通知變更要求的控制碼而完成通知變更要求。
+ERROR_PRIMARY_TRANSPORT_CONNECT_FAILED
+746 (0x2EA)
+{主要傳輸上的連線失敗}嘗試連線到主要傳輸上的遠端伺服器 %hs，但連線失敗。 電腦 WAS 能夠在次要傳輸上連線。
+ERROR_PAGE_FAULT_TRANSITION
+747 (0x2EB)
+分頁錯誤是轉換錯誤。
+ERROR_PAGE_FAULT_DEMAND_ZERO
+748 (0x2EC)
+分頁錯誤是要求零錯誤。
+ERROR_PAGE_FAULT_COPY_ON_WRITE
+749 (0x2ED)
+分頁錯誤是要求零錯誤。
+ERROR_PAGE_FAULT_GUARD_PAGE
+750 (0x2EE)
+分頁錯誤是要求零錯誤。
+ERROR_PAGE_FAULT_PAGING_FILE
+751 (0x2EF)
+從次要儲存體裝置讀取來滿足分頁錯誤。
+ERROR_CACHE_PAGE_LOCKED
+752 (0x2F0)
+作業期間已鎖定快取的頁面。
+ERROR_CRASH_DUMP
+753 (0x2F1)
+損毀傾印存在於分頁檔案中。
+ERROR_BUFFER_ALL_ZEROS
+754 (0x2F2)
+指定的緩衝區包含所有零。
+ERROR_REPARSE_OBJECT
+755 (0x2F3)
+物件管理員應該執行重新分析，因為檔案名導致符號連結。
+ERROR_RESOURCE_REQUIREMENTS_CHANGED
+756 (0x2F4)
+裝置已成功進行查詢停止，且其資源需求已變更。
+ERROR_TRANSLATION_COMPLETE
+757 (0x2F5)
+翻譯工具已將這些資源轉譯為全域空間，因此不應執行進一步的翻譯。
+ERROR_NOTHING_TO_TERMINATE
+758 (0x2F6)
+正在終止的進程沒有要終止的執行緒。
+ERROR_PROCESS_NOT_IN_JOB
+759 (0x2F7)
+指定的進程不是作業的一部分。
+ERROR_PROCESS_IN_JOB
+760 (0x2F8)
+指定的進程是作業的一部分。
+ERROR_VOLSNAP_HIBERNATE_READY
+761 (0x2F9)
+{磁片區陰影複製服務}系統現在已準備好進入休眠狀態。
+ERROR_FSFILTER_OP_COMPLETED_SUCCESSFULLY
+762 (0x2FA)
+檔案系統或檔案系統篩選驅動程式已成功完成 FsFilter 作業。
+ERROR_INTERRUPT_VECTOR_ALREADY_CONNECTED
+763 (0x2FB)
+指定的中斷向量已經連接。
+ERROR_INTERRUPT_STILL_CONNECTED
+764 (0x2FC)
+指定的插斷向量仍然已連接。
+ERROR_WAIT_FOR_OPLOCK
+765 (0x2FD)
+正在等候作業鎖定時遭到封鎖。
+ERROR_DBG_EXCEPTION_HANDLED
+766 (0x2FE)
+偵錯工具已處理例外狀況。
+ERROR_DBG_CONTINUE
+767 (0x2FF)
+偵錯工具會繼續。
+ERROR_CALLBACK_POP_STACK
+768 (0x300)
+使用者模式回呼和核心回呼框架應該移除例外狀況。
+ERROR_COMPRESSION_DISABLED
+769 (0x301)
+此磁片區已停用壓縮。
+ERROR_CANTFETCHBACKWARDS
+770 (0x302)
+資料提供者無法透過結果集回溯擷取。
+ERROR_CANTSCROLLBACKWARDS
+771 (0x303)
+資料提供者無法向後捲動結果集。
+ERROR_ROWSNOTRELEASED
+772 (0x304)
+資料提供者需要先釋放先前擷取的資料，再要求更多資料。
+ERROR_BAD_ACCESSOR_FLAGS
+773 (0x305)
+資料提供者無法解譯存取子中資料行系結所設定的旗標。
+ERROR_ERRORS_ENCOUNTERED
+774 (0x306)
+處理要求時發生一或多個錯誤。
+ERROR_NOT_CAPABLE
+775 (0x307)
+實作無法執行要求。
+ERROR_REQUEST_OUT_OF_SEQUENCE
+776 (0x308)
+元件的用戶端要求作業無效，因為元件實例的狀態無效。
+ERROR_VERSION_PARSE_ERROR
+777 (0x309)
+無法剖析版本號碼。
+ERROR_BADSTARTPOSITION
+778 (0x30A)
+反覆運算器的開始位置無效。
+ERROR_MEMORY_HARDWARE
+779 (0x30B)
+硬體回報了無法更正的記憶體錯誤。
+ERROR_DISK_REPAIR_DISABLED
+780 (0x30C)
+嘗試的作業需要啟用自我修復。
+ERROR_INSUFFICIENT_RESOURCE_FOR_SPECIFIED_SHARED_SECTION_SIZE
+781 (0x30D)
+配置會話記憶體時，桌面堆積發生錯誤。 系統事件記錄檔中有詳細資訊。
+ERROR_SYSTEM_POWERSTATE_TRANSITION
+782 (0x30E)
+系統電源狀態從 %2 轉換為 %3。
+ERROR_SYSTEM_POWERSTATE_COMPLEX_TRANSITION
+783 (0x30F)
+系統電源狀態從 %2 轉換為 %3，但可能會輸入 %4。
+ERROR_MCA_EXCEPTION
+784 (0x310)
+因為 MCA，執行緒會以 MCA 例外狀況來分派。
+ERROR_ACCESS_AUDIT_BY_POLICY
+785 (0x311)
+原則規則 %2 會監視 %1 的存取權。
+ERROR_ACCESS_DISABLED_NO_SAFER_UI_BY_POLICY
+786 (0x312)
+您的系統管理員已依原則規則 %2 限制對 %1 的存取。
+ERROR_ABANDON_HIBERFILE
+787 (0x313)
+有效的休眠檔案已失效，因此應該放棄。
+ERROR_LOST_WRITEBEHIND_DATA_NETWORK_DISCONNECTED
+788 (0x314)
+{延遲寫入失敗}Windows 無法儲存檔案 %hs 的所有資料;資料已遺失。 此錯誤可能是因為網路連線問題所造成。 請嘗試在其他位置儲存此檔案。
+ERROR_LOST_WRITEBEHIND_DATA_NETWORK_SERVER_ERROR
+789 (0x315)
+{延遲寫入失敗}Windows 無法儲存檔案 %hs 的所有資料;資料已遺失。 這個錯誤是由檔案所在的伺服器所傳回。 請嘗試在其他位置儲存此檔案。
+ERROR_LOST_WRITEBEHIND_DATA_LOCAL_DISK_ERROR
+790 (0x316)
+{延遲寫入失敗}Windows 無法儲存檔案 %hs 的所有資料;資料已遺失。 如果裝置已移除或媒體受到寫入保護，可能會造成此錯誤。
+ERROR_BAD_MCFG_TABLE
+791 (0x317)
+此裝置所需的資源與 MCFG 資料表衝突。
+ERROR_DISK_REPAIR_REDIRECTED
+792 (0x318)
+磁片區修復在線上時無法執行。 請排程讓磁片區離線，以便修復磁片區。
+ERROR_DISK_REPAIR_UNSUCCESSFUL
+793 (0x319)
+磁片區修復未成功。
+ERROR_CORRUPT_LOG_OVERFULL
+794 (0x31A)
+其中一個磁片區損毀記錄已滿。 不會記錄可能偵測到的進一步損毀。
+ERROR_CORRUPT_LOG_CORRUPTED
+795 (0x31B)
+其中一個磁片區損毀記錄在內部損毀，而且必須重新建立。 磁片區可能包含未偵測到的損毀，而且必須掃描。
+ERROR_CORRUPT_LOG_UNAVAILABLE
+796 (0x31C)
+其中一個磁片區損毀記錄無法運作。
+ERROR_CORRUPT_LOG_DELETED_FULL
+797 (0x31D)
+其中一個磁片區損毀記錄遭到刪除，同時仍有損毀記錄。 磁片區包含偵測到的損毀，而且必須掃描。
+ERROR_CORRUPT_LOG_CLEARED
+798 (0x31E)
+chkdsk 清除了其中一個磁片區損毀記錄，不再包含真正的損毀。
+ERROR_ORPHAN_NAME_EXHAUSTED
+799 (0x31F)
+磁片區上有孤立的檔案，但無法復原，因為無法在復原目錄中建立更多新名稱。 檔案必須從復原目錄移動。
+ERROR_OPLOCK_SWITCHED_TO_NEW_HANDLE
+800 (0x320)
+與此控制碼相關聯的 oplock 現在與不同的控制碼相關聯。
+ERROR_CANNOT_GRANT_REQUESTED_OPLOCK
+801 (0x321)
+無法授與要求層級的作業。 較低層級的 oplock 可能可供使用。
+ERROR_CANNOT_BREAK_OPLOCK
+802 (0x322)
+作業未順利完成，因為它會導致作業中斷。 呼叫端已要求現有的 oplock 不會中斷。
+ERROR_OPLOCK_HANDLE_CLOSED
+803 (0x323)
+已關閉此 oplock 關聯的控制碼。 oplock 現在已中斷。
+ERROR_NO_ACE_CONDITION
+804 (0x324)
+指定的存取控制專案 (ACE) 不包含條件。
+ERROR_INVALID_ACE_CONDITION
+805 (0x325)
+指定的存取控制專案 (ACE) 包含不正確條件。
+ERROR_FILE_HANDLE_REVOKED
+806 (0x326)
+已撤銷指定之檔案控制碼的存取權。
+ERROR_IMAGE_AT_DIFFERENT_BASE
+807 (0x327)
+映射檔與映射檔中指定的影像檔案對應到不同的位址，但修正程式仍會自動在映射上執行。
+ERROR_EA_ACCESS_DENIED
+994 (0x3E2)
+拒絕存取擴充屬性。
+ERROR_OPERATION_ABORTED
+995 (0x3E3)
+由於執行緒結束或應用程式的要求，因此已經中止 I/O 作業。
+ERROR_IO_INCOMPLETE
+996 (0x3E4)
+重迭的 I/O 事件不是處於訊號狀態。
+ERROR_IO_PENDING
+997 (0x3E5)
+重迭的 I/O 作業正在進行中。
+ERROR_NOACCESS
+998 (0x3E6)
+對記憶體位置的存取無效。
+ERROR_SWAPERROR
+999 (0x3E7)
+執行頁中作業時發生錯誤。
+ERROR_STACK_OVERFLOW
+1001 (0x3E9)
+遞迴太深;堆疊溢位。
+ERROR_INVALID_MESSAGE
+1002 (0x3EA)
+視窗無法對傳送的訊息採取動作。
+ERROR_CAN_NOT_COMPLETE
+1003 (0x3EB)
+無法完成此函式。
+ERROR_INVALID_FLAGS
+1004 (0x3EC)
+不正確旗標。
+ERROR_UNRECOGNIZED_VOLUME
+1005 (0x3ED)
+磁片區不包含已辨識的檔案系統。 請確定已載入所有必要的檔案系統驅動程式，且磁片區未損毀。
+ERROR_FILE_INVALID
+1006 (0x3EE)
+檔案的磁片區已經外部改變，因此開啟的檔案不再有效。
+ERROR_FULLSCREEN_MODE
+1007 (0x3EF)
+要求的作業無法以全螢幕模式執行。
+ERROR_NO_TOKEN
+1008 (0x3F0)
+嘗試參考不存在的權杖。
+ERROR_BADDB
+1009 (0x3F1)
+組態登錄資料庫已損毀。
+ERROR_BADKEY
+1010 (0x3F2)
+組態登錄機碼無效。
+ERROR_CANTOPEN
+1011 (0x3F3)
+無法開啟組態登錄機碼。
+ERROR_CANTREAD
+1012 (0x3F4)
+無法讀取組態登錄機碼。
+ERROR_CANTWRITE
+1013 (0x3F5)
+無法寫入組態登錄機碼。
+ERROR_REGISTRY_RECOVERED
+1014 (0x3F6)
+登錄資料庫中的其中一個檔案必須使用記錄或替代複本來復原。 復原成功。
+ERROR_REGISTRY_CORRUPT
+1015 (0x3F7)
+登錄已損毀。 包含登錄資料的其中一個檔案結構已損毀，或檔案的系統記憶體映射已損毀，或無法復原檔案，因為替代複本或記錄檔不存在或損毀。
+ERROR_REGISTRY_IO_FAILED
+1016 (0x3F8)
+登錄所起始的 I/O 作業無法復原。 登錄無法讀取或寫出或清除包含系統登錄映射的其中一個檔案。
+ERROR_NOT_REGISTRY_FILE
+1017 (0x3F9)
+系統嘗試將檔案載入或還原至登錄，但指定的檔案不是登錄檔案格式。
+ERROR_KEY_DELETED
+1018 (0x3FA)
+在標示為要刪除的登錄機碼上嘗試不合法的作業。
+ERROR_NO_LOG_SPACE
+1019 (0x3FB)
+系統無法在登錄記錄中配置所需的空間。
+ERROR_KEY_HAS_CHILDREN
+1020 (0x3FC)
+無法在具有子機碼或值的登錄機碼中建立符號連結。
+ERROR_CHILD_MUST_BE_VOLATILE
+1021 (0x3FD)
+無法在變動性父索引鍵下建立穩定子機碼。
+ERROR_NOTIFY_ENUM_DIR
+1022 (0x3FE)
+正在完成通知變更要求，而且不會在呼叫端的緩衝區中傳回信息。 呼叫端現在必須列舉檔案以尋找變更。
+ERROR_DEPENDENT_SERVICES_RUNNING
+1051 (0x41B)
+停止控制項已傳送至其他執行中服務相依的服務。
+ERROR_INVALID_SERVICE_CONTROL
+1052 (0x41C)
+要求的控制項對此服務無效。
+ERROR_SERVICE_REQUEST_TIMEOUT
+1053 (0x41D)
+服務未即時回應啟動或控制要求。
+ERROR_SERVICE_NO_THREAD
+1054 (0x41E)
+無法為服務建立執行緒。
+ERROR_SERVICE_DATABASE_LOCKED
+1055 (0x41F)
+服務資料庫已鎖定。
+ERROR_SERVICE_ALREADY_RUNNING
+1056 (0x420)
+服務的實例已在執行中。
+ERROR_INVALID_SERVICE_ACCOUNT
+1057 (0x421)
+帳戶名稱無效或不存在，或密碼對指定的帳號名稱無效。
+ERROR_SERVICE_DISABLED
+1058 (0x422)
+無法啟動服務，原因可能是服務已停用，或服務沒有已啟用的裝置與其相關聯。
+ERROR_CIRCULAR_DEPENDENCY
+1059 (0x423)
+已指定迴圈服務相依性。
+ERROR_SERVICE_DOES_NOT_EXIST
+1060 (0x424)
+指定的服務不存在為已安裝的服務。
+ERROR_SERVICE_CANNOT_ACCEPT_CTRL
+1061 (0x425)
+服務目前無法接受控制訊息。
+ERROR_SERVICE_NOT_ACTIVE
+1062 (0x426)
+尚未啟動服務。
+ERROR_FAILED_SERVICE_CONTROLLER_CONNECT
+1063 (0x427)
+服務進程無法連線到服務控制器。
+ERROR_EXCEPTION_IN_SERVICE
+1064 (0x428)
+處理控制項要求時，服務中發生例外狀況。
+ERROR_DATABASE_DOES_NOT_EXIST
+1065 (0x429)
+指定的資料庫不存在。
+ERROR_SERVICE_SPECIFIC_ERROR
+1066 (0x42A)
+服務已傳回服務特定的錯誤碼。
+ERROR_PROCESS_ABORTED
+1067 (0x42B)
+進程意外終止。
+ERROR_SERVICE_DEPENDENCY_FAIL
+1068 (0x42C)
+相依性服務或群組無法啟動。
+ERROR_SERVICE_LOGON_FAILED
+1069 (0x42D)
+登入失敗，因此服務無法啟動。
+ERROR_SERVICE_START_HANG
+1070 (0x42E)
+啟動之後，服務會處於啟動擱置狀態。
+ERROR_INVALID_SERVICE_LOCK
+1071 (0x42F)
+指定的服務資料庫鎖定無效。
+ERROR_SERVICE_MARKED_FOR_DELETE
+1072 (0x430)
+指定的服務已標示為要刪除。
+ERROR_SERVICE_EXISTS
+1073 (0x431)
+指定的服務已經存在。
+ERROR_ALREADY_RUNNING_LKG
+1074 (0x432)
+系統目前正在執行最後一個已知良好的組態。
+ERROR_SERVICE_DEPENDENCY_DELETED
+1075 (0x433)
+相依性服務不存在或已標示為要刪除。
+ERROR_BOOT_ALREADY_ACCEPTED
+1076 (0x434)
+已接受目前的開機，以作為最後已知良好的控制集使用。
+ERROR_SERVICE_NEVER_STARTED
+1077 (0x435)
+上次開機後，未嘗試啟動服務。
+ERROR_DUPLICATE_SERVICE_NAME
+1078 (0x436)
+名稱已在使用中作為服務名稱或服務顯示名稱。
+ERROR_DIFFERENT_SERVICE_ACCOUNT
+1079 (0x437)
+針對此服務指定的帳號與針對相同進程中執行的其他服務所指定的帳號不同。
+ERROR_CANNOT_DETECT_DRIVER_FAILURE
+1080 (0x438)
+失敗動作只能針對 Win32 服務設定，不適用於驅動程式。
+ERROR_CANNOT_DETECT_PROCESS_ABORT
+1081 (0x439)
+此服務會在與服務控制管理員相同的進程中執行。 因此，如果此服務的進程意外終止，服務控制管理員就無法採取動作。
+ERROR_NO_RECOVERY_PROGRAM
+1082 (0x43A)
+此服務未設定任何復原程式。
+ERROR_SERVICE_NOT_IN_EXE
+1083 (0x43B)
+此服務設定為在 中執行的可執行程式不會實作服務。
+ERROR_NOT_SAFEBOOT_SERVICE
+1084 (0x43C)
+此服務無法在安全模式中啟動。
+ERROR_END_OF_MEDIA
+1100 (0x44C)
+已觸達磁帶的實體結尾。
+ERROR_FILEMARK_DETECTED
+1101 (0x44D)
+磁帶存取已達檔案標記。
+ERROR_BEGINNING_OF_MEDIA
+1102 (0x44E)
+遇到磁帶或分割區的開頭。
+ERROR_SETMARK_DETECTED
+1103 (0x44F)
+磁帶存取已到達一組檔案的結尾。
+ERROR_NO_DATA_DETECTED
+1104 (0x450)
+磁帶上沒有更多資料。
+ERROR_PARTITION_FAILURE
+1105 (0x451)
+無法分割磁帶。
+ERROR_INVALID_BLOCK_LENGTH
+1106 (0x452)
+存取多卷積分割區的新磁帶時，目前的區塊大小不正確。
+ERROR_DEVICE_NOT_PARTITIONED
+1107 (0x453)
+載入磁帶時找不到磁帶磁碟分割資訊。
+ERROR_UNABLE_TO_LOCK_MEDIA
+1108 (0x454)
+無法鎖定媒體退出機制。
+ERROR_UNABLE_TO_UNLOAD_MEDIA
+1109 (0x455)
+無法卸載媒體。
+ERROR_MEDIA_CHANGED
+1110 (0x456)
+磁片磁碟機中的媒體可能已變更。
+ERROR_BUS_RESET
+1111 (0x457)
+I/O 匯流排已重設。
+ERROR_NO_MEDIA_IN_DRIVE
+1112 (0x458)
+磁片磁碟機中沒有媒體。
+ERROR_NO_UNICODE_TRANSLATION
+1113 (0x459)
+目標多位元組字碼頁中沒有 Unicode 字元的對應。
+ERROR_DLL_INIT_FAILED
+1114 (0x45A)
+動態連結程式庫 (DLL) 初始化常式失敗。
+ERROR_SHUTDOWN_IN_PROGRESS
+1115 (0x45B)
+系統關機正在進行中。
+ERROR_NO_SHUTDOWN_IN_PROGRESS
+1116 (0x45C)
+無法中止系統關機，因為沒有任何關機正在進行中。
+ERROR_IO_DEVICE
+1117 (0x45D)
+因為 I/O 裝置錯誤，所以無法執行要求。
+ERROR_SERIAL_NO_DEVICE
+1118 (0x45E)
+未成功初始化任何序列裝置。 序列驅動程式將會卸載。
+ERROR_IRQ_BUSY
+1119 (0x45F)
+無法開啟與其他裝置共用中斷要求 (IRQ) 的裝置。 至少有一個使用 IRQ 的其他裝置已經開啟。
+ERROR_MORE_WRITES
+1120 (0x460)
+序列 I/O 作業是由另一個寫入序列埠所完成。 IOCTL_SERIAL_XOFF_COUNTER達到零。)
+ERROR_COUNTER_TIMEOUT
+1121 (0x461)
+序列 I/O 作業已完成，因為逾時期間已過期。 IOCTL_SERIAL_XOFF_COUNTER未達到零。)
+ERROR_FLOPPY_ID_MARK_NOT_FOUND
+1122 (0x462)
+在磁碟片上找不到識別碼位址標記。
+ERROR_FLOPPY_WRONG_CYLINDER
+1123 (0x463)
+磁片磁碟機磁區識別碼欄位與磁片磁碟機控制器追蹤位址不符。
+ERROR_FLOPPY_UNKNOWN_ERROR
+1124 (0x464)
+磁片磁碟機控制器回報磁片磁碟機無法辨識的錯誤。
+ERROR_FLOPPY_BAD_REGISTERS
+1125 (0x465)
+磁碟片控制器傳回不一致的結果會導致其暫存器。
+ERROR_DISK_RECALIBRATE_FAILED
+1126 (0x466)
+存取硬碟時，即使重試之後，重新程式庫作業也會失敗。
+ERROR_DISK_OPERATION_FAILED
+1127 (0x467)
+存取硬碟時，即使重試之後，磁片作業也會失敗。
+ERROR_DISK_RESET_FAILED
+1128 (0x468)
+存取硬碟時，需要磁碟控制卡重設，但甚至失敗。
+ERROR_EOM_OVERFLOW
+1129 (0x469)
+遇到實體磁帶結尾。
+ERROR_NOT_ENOUGH_SERVER_MEMORY
+1130 (0x46A)
+沒有足夠的可用伺服器儲存空間來處理此命令。
+ERROR_POSSIBLE_DEADLOCK
+1131 (0x46B)
+偵測到潛在的死結狀況。
+ERROR_MAPPED_ALIGNMENT
+1132 (0x46C)
+指定的基底位址或檔案位移沒有適當的對齊方式。
+ERROR_SET_POWER_STATE_VETOED
+1140 (0x474)
+另一個應用程式或驅動程式已嘗試變更系統電源狀態。
+ERROR_SET_POWER_STATE_FAILED
+1141 (0x475)
+系統 BIOS 嘗試變更系統電源狀態失敗。
+ERROR_TOO_MANY_LINKS
+1142 (0x476)
+嘗試在檔案上建立比檔案系統支援的更多連結。
+ERROR_OLD_WIN_VERSION
+1150 (0x47E)
+指定的程式需要較新版本的 Windows。
+ERROR_APP_WRONG_OS
+1151 (0x47F)
+所指定的程式不是 Windows 或 MS-DOS 程式。
+ERROR_SINGLE_INSTANCE_APP
+1152 (0x480)
+無法啟動指定程式的多個實例。
+ERROR_RMODE_APP
+1153 (0x481)
+指定的程式是針對舊版 Windows 所撰寫。
+ERROR_INVALID_DLL
+1154 (0x482)
+執行此應用程式所需的其中一個程式庫檔案已損毀。
+ERROR_NO_ASSOCIATION
+1155 (0x483)
+此作業沒有應用程式與指定的檔案相關聯。
+ERROR_DDE_FAIL
+1156 (0x484)
+將命令傳送至應用程式時發生錯誤。
+ERROR_DLL_NOT_FOUND
+1157 (0x485)
+找不到執行此應用程式所需的其中一個程式庫檔案。
+ERROR_NO_MORE_USER_HANDLES
+1158 (0x486)
+目前的進程已使用其所有視窗管理員物件的控制碼系統額度。
+ERROR_MESSAGE_SYNC_ONLY
+1159 (0x487)
+訊息只能與同步作業搭配使用。
+ERROR_SOURCE_ELEMENT_EMPTY
+1160 (0x488)
+指定的來源元素沒有媒體。
+ERROR_DESTINATION_ELEMENT_FULL
+1161 (0x489)
+指定的目的地專案已經包含媒體。
+ERROR_ILLEGAL_ELEMENT_ADDRESS
+1162 (0x48A)
+指定的專案不存在。
+ERROR_MAGAZINE_NOT_PRESENT
+1163 (0x48B)
+指定的元素是不存在的雜誌的一部分。
+ERROR_DEVICE_REINITIALIZATION_NEEDED
+1164 (0x48C)
+指定的裝置因為硬體錯誤而需要重新初始化。
+ERROR_DEVICE_REQUIRES_CLEANING
+1165 (0x48D)
+裝置已指出在嘗試進一步作業之前，必須先清除。
+ERROR_DEVICE_DOOR_OPEN
+1166 (0x48E)
+裝置已指出其門已開啟。
+ERROR_DEVICE_NOT_CONNECTED
+1167 (0x48F)
+裝置未連線。
+ERROR_NOT_FOUND
+1168 (0x490)
+Element not found.
+ERROR_NO_MATCH
+1169 (0x491)
+索引中的指定索引鍵沒有相符專案。
+ERROR_SET_NOT_FOUND
+1170 (0x492)
+指定的屬性集不存在於 物件上。
+ERROR_POINT_NOT_FOUND
+1171 (0x493)
+傳遞至 GetMouseMovePoints 的點不在緩衝區中。
+ERROR_NO_TRACKING_SERVICE
+1172 (0x494)
+追蹤 (工作站) 服務未執行。
+ERROR_NO_VOLUME_ID
+1173 (0x495)
+找不到磁片區識別碼。
+ERROR_UNABLE_TO_REMOVE_REPLACED
+1175 (0x497)
+無法移除要取代的檔案。
+ERROR_UNABLE_TO_MOVE_REPLACEMENT
+1176 (0x498)
+無法將取代檔案移至要取代的檔案。 要取代的檔案已保留其原始名稱。
+ERROR_UNABLE_TO_MOVE_REPLACEMENT_2
+1177 (0x499)
+無法將取代檔案移至要取代的檔案。 要取代的檔案已使用備份名稱重新命名。
+ERROR_JOURNAL_DELETE_IN_PROGRESS
+1178 (0x49A)
+正在刪除磁片區變更日誌。
+ERROR_JOURNAL_NOT_ACTIVE
+1179 (0x49B)
+磁片區變更日誌未使用中。
+ERROR_POTENTIAL_FILE_FOUND
+1180 (0x49C)
+找到檔案，但可能不是正確的檔案。
+ERROR_JOURNAL_ENTRY_DELETED
+1181 (0x49D)
+記錄項目已從日誌中刪除。
+ERROR_SHUTDOWN_IS_SCHEDULED
+1190 (0x4A6)
+系統已排定關機。
+ERROR_SHUTDOWN_USERS_LOGGED_ON
+1191 (0x4A7)
+系統關機無法起始，因為有其他使用者登入電腦。
+ERROR_BAD_DEVICE
+1200 (0x4B0)
+指定的裝置名稱無效。
+ERROR_CONNECTION_UNAVAIL
+1201 (0x4B1)
+裝置目前未連線，但它是記住的連線。
+ERROR_DEVICE_ALREADY_REMEMBERED
+1202 (0x4B2)
+本機裝置名稱具有另一個網路資源的記住連線。
+ERROR_NO_NET_OR_BAD_PATH
+1203 (0x4B3)
+網路路徑的類型不正確、不存在，或網路提供者目前無法使用。 請嘗試重新輸入路徑，或連絡您的網路系統管理員。
+ERROR_BAD_PROVIDER
+1204 (0x4B4)
+指定的網路提供者名稱無效。
+ERROR_CANNOT_OPEN_PROFILE
+1205 (0x4B5)
+無法開啟網路連線設定檔。
+ERROR_BAD_PROFILE
+1206 (0x4B6)
+網路連線設定檔已損毀。
+ERROR_NOT_CONTAINER
+1207 (0x4B7)
+無法列舉非容器。
+ERROR_EXTENDED_ERROR
+1208 (0x4B8)
+發生擴充錯誤。
+ERROR_INVALID_GROUPNAME
+1209 (0x4B9)
+指定組名的格式無效。
+ERROR_INVALID_COMPUTERNAME
+1210 (0x4BA)
+指定電腦名稱稱的格式無效。
+ERROR_INVALID_EVENTNAME
+1211 (0x4BB)
+指定事件名稱的格式無效。
+ERROR_INVALID_DOMAINNAME
+1212 (0x4BC)
+指定功能變數名稱的格式無效。
+ERROR_INVALID_SERVICENAME
+1213 (0x4BD)
+指定服務名稱的格式無效。
+ERROR_INVALID_NETNAME
+1214 (0x4BE)
+指定網路名稱的格式無效。
+ERROR_INVALID_SHARENAME
+1215 (0x4BF)
+指定共用名稱的格式無效。
+ERROR_INVALID_PASSWORDNAME
+1216 (0x4C0)
+指定密碼的格式無效。
+ERROR_INVALID_MESSAGENAME
+1217 (0x4C1)
+指定之訊息名稱的格式無效。
+ERROR_INVALID_MESSAGEDEST
+1218 (0x4C2)
+指定之訊息目的地的格式無效。
+ERROR_SESSION_CREDENTIAL_CONFLICT
+1219 (0x4C3)
+不允許同一位使用者使用一個以上的使用者名稱，對伺服器或共用資源進行多個連線。 中斷所有先前與伺服器或共用資源的連線，然後再試一次。
+ERROR_REMOTE_SESSION_LIMIT_EXCEEDED
+1220 (0x4C4)
+嘗試建立網路伺服器的會話，但該伺服器已建立太多會話。
+ERROR_DUP_DOMAINNAME
+1221 (0x4C5)
+工作組或功能變數名稱已經由網路上的另一部電腦使用。
+ERROR_NO_NETWORK
+1222 (0x4C6)
+網路不存在或未啟動。
+ERROR_CANCELLED
+1223 (0x4C7)
+使用者已取消作業。
+ERROR_USER_MAPPED_FILE
+1224 (0x4C8)
+要求的作業無法在開啟使用者對應區段的檔案上執行。
+ERROR_CONNECTION_REFUSED
+1225 (0x4C9)
+遠端電腦拒絕網路連線。
+ERROR_GRACEFUL_DISCONNECT
+1226 (0x4CA)
+網路連線已正常關閉。
+ERROR_ADDRESS_ALREADY_ASSOCIATED
+1227 (0x4CB)
+網路傳輸端點已經有與其相關聯的位址。
+ERROR_ADDRESS_NOT_ASSOCIATED
+1228 (0x4CC)
+位址尚未與網路端點相關聯。
+ERROR_CONNECTION_INVALID
+1229 (0x4CD)
+嘗試在不存在的網路連線上進行作業。
+ERROR_CONNECTION_ACTIVE
+1230 (0x4CE)
+在作用中網路連線上嘗試了不正確作業。
+ERROR_NETWORK_UNREACHABLE
+1231 (0x4CF)
+無法連線到網路位置。 如需網路疑難排解的相關資訊，請參閱 Windows 說明。
+ERROR_HOST_UNREACHABLE
+1232 (0x4D0)
+無法連線到網路位置。 如需網路疑難排解的相關資訊，請參閱 Windows 說明。
+ERROR_PROTOCOL_UNREACHABLE
+1233 (0x4D1)
+無法連線到網路位置。 如需網路疑難排解的相關資訊，請參閱 Windows 說明。
+ERROR_PORT_UNREACHABLE
+1234 (0x4D2)
+遠端系統上的目的地網路端點沒有服務運作。
+ERROR_REQUEST_ABORTED
+1235 (0x4D3)
+要求已中止。
+ERROR_CONNECTION_ABORTED
+1236 (0x4D4)
+網路連線已由本機系統中止。
+ERROR_RETRY
+1237 (0x4D5)
+無法完成作業。 應該執行重試。
+ERROR_CONNECTION_COUNT_LIMIT
+1238 (0x4D6)
+無法連線到伺服器，因為已達到此帳戶並行連線數目的限制。
+ERROR_LOGIN_TIME_RESTRICTION
+1239 (0x4D7)
+嘗試在此帳戶的未授權時間內登入。
+ERROR_LOGIN_WKSTA_RESTRICTION
+1240 (0x4D8)
+此帳戶未獲授權從此月臺登入。
+ERROR_INCORRECT_ADDRESS
+1241 (0x4D9)
+網路位址無法用於要求的作業。
+ERROR_ALREADY_REGISTERED
+1242 (0x4DA)
+服務已註冊。
+ERROR_SERVICE_NOT_FOUND
+1243 (0x4DB)
+指定的服務不存在。
+ERROR_NOT_AUTHENTICATED
+1244 (0x4DC)
+未執行要求的作業，因為使用者尚未通過驗證。
+ERROR_NOT_LOGGED_ON
+1245 (0x4DD)
+未執行要求的作業，因為使用者尚未登入網路。 指定的服務不存在。
+ERROR_CONTINUE
+1246 (0x4DE)
+繼續進行工作。
+ERROR_ALREADY_INITIALIZED
+1247 (0x4DF)
+嘗試在初始化完成時執行初始化作業。
+ERROR_NO_MORE_DEVICES
+1248 (0x4E0)
+沒有其他本機裝置。
+ERROR_NO_SUCH_SITE
+1249 (0x4E1)
+指定的網站不存在。
+ERROR_DOMAIN_CONTROLLER_EXISTS
+1250 (0x4E2)
+具有指定名稱的網域控制站已經存在。
+ERROR_ONLY_IF_CONNECTED
+1251 (0x4E3)
+只有在您連線到伺服器時，才支援此作業。
+ERROR_OVERRIDE_NOCHANGES
+1252 (0x4E4)
+即使沒有任何變更，群組原則架構也應該呼叫擴充功能。
+ERROR_BAD_USER_PROFILE
+1253 (0x4E5)
+指定的使用者沒有有效的設定檔。
+ERROR_NOT_SUPPORTED_ON_SBS
+1254 (0x4E6)
+在執行 Windows Server 2003 for Small Business Server 的電腦上不支援這項作業。
+ERROR_SERVER_SHUTDOWN_IN_PROGRESS
+1255 (0x4E7)
+伺服器電腦正在關閉。
+ERROR_HOST_DOWN
+1256 (0x4E8)
+遠端系統無法使用。 如需網路疑難排解的相關資訊，請參閱 Windows 說明。
+ERROR_NON_ACCOUNT_SID
+1257 (0x4E9)
+提供的安全性識別碼不是來自帳戶網域。
+ERROR_NON_DOMAIN_SID
+1258 (0x4EA)
+提供的安全性識別碼沒有網域元件。
+ERROR_APPHELP_BLOCK
+1259 (0x4EB)
+AppHelp 對話方塊已取消，因而防止應用程式啟動。
+ERROR_ACCESS_DISABLED_BY_POLICY
+1260 (0x4EC)
+群組原則會封鎖此程式。 如需詳細資訊，請連絡您的系統管理員。
+ERROR_REG_NAT_CONSUMPTION
+1261 (0x4ED)
+程式嘗試使用不正確暫存器值。 通常是由未初始化的暫存器所造成。 此錯誤是 Itanium 特有的。
+ERROR_CSCSHARE_OFFLINE
+1262 (0x4EE)
+共用目前離線或不存在。
+ERROR_PKINIT_FAILURE
+1263 (0x4EF)
+Kerberos 通訊協定在智慧卡登入期間驗證 KDC 憑證時發生錯誤。 系統事件記錄檔中有詳細資訊。
+ERROR_SMARTCARD_SUBSYSTEM_FAILURE
+1264 (0x4F0)
+嘗試使用智慧卡子系統時，Kerberos 通訊協定發生錯誤。
+ERROR_DOWNGRADE_DETECTED
+1265 (0x4F1)
+系統無法連絡網域控制站以服務驗證要求。 請稍後再試一次。
+ERROR_MACHINE_LOCKED
+1271 (0x4F7)
+電腦已鎖定，而且無法在沒有強制選項的情況下關閉。
+ERROR_CALLBACK_SUPPLIED_INVALID_DATA
+1273 (0x4F9)
+呼叫時，應用程式定義的回呼會提供不正確資料。
+ERROR_SYNC_FOREGROUND_REFRESH_REQUIRED
+1274 (0x4FA)
+群組原則架構應該在同步前景原則重新整理中呼叫擴充功能。
+ERROR_DRIVER_BLOCKED
+1275 (0x4FB)
+此驅動程式已遭到封鎖而無法載入。
+ERROR_INVALID_IMPORT_OF_NON_DLL
+1276 (0x4FC)
+動態連結程式庫 (DLL) 參考了不是 DLL 或進程可執行檔映射的模組。
+ERROR_ACCESS_DISABLED_WEBBLADE
+1277 (0x4FD)
+Windows 無法開啟此程式，因為它已停用。
+ERROR_ACCESS_DISABLED_WEBBLADE_TAMPER
+1278 (0x4FE)
+Windows 無法開啟此程式，因為授權強制執行系統遭到竄改或損毀。
+ERROR_RECOVERY_FAILURE
+1279 (0x4FF)
+交易復原失敗。
+ERROR_ALREADY_FIBER
+1280 (0x500)
+目前的執行緒已轉換為 Fiber。
+ERROR_ALREADY_THREAD
+1281 (0x501)
+目前的執行緒已經從光纖轉換。
+ERROR_STACK_BUFFER_OVERRUN
+1282 (0x502)
+系統偵測到此應用程式中堆疊式緩衝區的滿溢。 此滿溢可能會允許惡意使用者控制此應用程式。
+ERROR_PARAMETER_QUOTA_EXCEEDED
+1283 (0x503)
+其中一個參數中存在的資料超過函式可以運作的資料。
+ERROR_DEBUGGER_INACTIVE
+1284 (0x504)
+嘗試對偵錯物件執行作業失敗，因為物件正在刪除。
+ERROR_DELAY_LOAD_FAILED
+1285 (0x505)
+嘗試延遲載入.dll或取得延遲載入.dll中的函式位址失敗。
+ERROR_VDM_DISALLOWED
+1286 (0x506)
+%1 是 16 位應用程式。 您沒有執行 16 位應用程式的許可權。 向系統管理員檢查您的許可權。
+ERROR_UNIDENTIFIED_ERROR
+1287 (0x507)
+資訊不足，無法識別失敗的原因。
+ERROR_INVALID_CRUNTIME_PARAMETER
+1288 (0x508)
+傳遞至 C 執行時間函式的參數不正確。
+ERROR_BEYOND_VDL
+1289 (0x509)
+作業發生超過檔案的有效資料長度。
+ERROR_INCOMPATIBLE_SERVICE_SID_TYPE
+1290 (0x50A)
+服務啟動失敗，因為相同進程中的一或多個服務具有不相容的服務 SID 類型設定。 具有受限制服務 SID 類型的服務只能與其他具有受限制 SID 類型的服務並存于相同的進程中。 如果剛設定此服務的服務 SID 類型，則必須重新開機裝載進程，才能啟動此服務。
+在 Windows Server 2003 和 Windows XP 上，不受限制的服務無法與其他服務共存于相同的進程中。 具有不受限制服務 SID 類型的服務必須移至擁有的進程，才能啟動此服務。
+ERROR_DRIVER_PROCESS_TERMINATED
+1291 (0x50B)
+裝載此裝置驅動程式的進程已終止。
+ERROR_IMPLEMENTATION_LIMIT
+1292 (0x50C)
+作業嘗試超過實作定義的限制。
+ERROR_PROCESS_IS_PROTECTED
+1293 (0x50D)
+目標進程或目標執行緒的包含進程都是受保護的進程。
+ERROR_SERVICE_NOTIFY_CLIENT_LAGGING
+1294 (0x50E)
+服務通知用戶端落後電腦中服務的目前狀態太過長。
+ERROR_DISK_QUOTA_EXCEEDED
+1295 (0x50F)
+要求的檔案作業失敗，因為超過儲存體配額。 若要釋放磁碟空間，請將檔案移至不同的位置或刪除不必要的檔案。 如需詳細資訊，請連絡您的系統管理員。
+ERROR_CONTENT_BLOCKED
+1296 (0x510)
+要求的檔案作業失敗，因為儲存原則會封鎖該類型的檔案。 如需詳細資訊，請連絡您的系統管理員。
+ERROR_INCOMPATIBLE_SERVICE_PRIVILEGE
+1297 (0x511)
+服務需要正常運作的許可權不存在於服務帳戶組態中。 您可以使用 Services Microsoft Management Console (MMC) 嵌入式管理單元 (services.msc) 和本機安全性設定 MMC 嵌入式管理單元 (secpol.msc) 來檢視服務組態和帳戶設定。
+ERROR_APP_HANG
+1298 (0x512)
+此作業所涉及的執行緒似乎沒有回應。
+ERROR_INVALID_LABEL
+1299 (0x513)
+表示特定安全性識別碼可能不會指派為物件的標籤。
+ERROR_NOT_ALL_ASSIGNED
+1300 (0x514)
+並非所有參考的許可權或群組都會指派給呼叫端。
+ERROR_SOME_NOT_MAPPED
+1301 (0x515)
+未完成帳戶名稱和安全性識別碼之間的某些對應。
+ERROR_NO_QUOTAS_FOR_ACCOUNT
+1302 (0x516)
+此帳戶未特別設定系統配額限制。
+ERROR_LOCAL_USER_SESSION_KEY
+1303 (0x517)
+沒有可用的加密金鑰。 傳回已知的加密金鑰。
+ERROR_Null_LM_PASSWORD
+1304 (0x518)
+密碼太複雜，無法轉換成 LAN 管理員密碼。 傳回的 LAN Manager 密碼是 Null 字串。
+ERROR_UNKNOWN_REVISION
+1305 (0x519)
+修訂層級未知。
+ERROR_REVISION_MISMATCH
+1306 (0x51A)
+表示兩個修訂層級不相容。
+ERROR_INVALID_OWNER
+1307 (0x51B)
+此安全性識別碼可能不會指派為此物件的擁有者。
+ERROR_INVALID_PRIMARY_GROUP
+1308 (0x51C)
+此安全性識別碼可能不會指派為物件的主要群組。
+ERROR_NO_IMPERSONATION_TOKEN
+1309 (0x51D)
+嘗試由目前未模擬用戶端的執行緒在模擬權杖上操作。
+ERROR_CANT_DISABLE_MANDATORY
+1310 (0x51E)
+群組可能無法停用。
+ERROR_NO_LOGON_SERVERS
+1311 (0x51F)
+目前沒有可供服務登入要求的登入伺服器。
+ERROR_NO_SUCH_LOGON_SESSION
+1312 (0x520)
+指定的登入工作階段不存在。 可能已遭到終止。
+ERROR_NO_SUCH_PRIVILEGE
+1313 (0x521)
+指定的許可權不存在。
+ERROR_PRIVILEGE_NOT_HELD
+1314 (0x522)
+用戶端沒有必要的權限。
+ERROR_INVALID_ACCOUNT_NAME
+1315 (0x523)
+提供的名稱不是格式正確的帳戶名稱。
+ERROR_USER_EXISTS
+1316 (0x524)
+指定的帳戶已經存在。
+ERROR_NO_SUCH_USER
+1317 (0x525)
+指定的帳號不存在。
+ERROR_GROUP_EXISTS
+1318 (0x526)
+指定的群組已經存在。
+ERROR_NO_SUCH_GROUP
+1319 (0x527)
+指定的群組不存在。
+ERROR_MEMBER_IN_GROUP
+1320 (0x528)
+指定的使用者帳戶已經是指定群組的成員，或無法刪除指定的群組，因為它包含成員。
+ERROR_MEMBER_NOT_IN_GROUP
+1321 (0x529)
+指定的使用者帳戶不是指定之群群組帳戶的成員。
+ERROR_LAST_ADMIN
+1322 (0x52A)
+不允許此作業，因為可能會導致系統管理帳戶停用、刪除或無法登入。
+ERROR_WRONG_PASSWORD
+1323 (0x52B)
+無法更新密碼。 提供為目前密碼的值不正確。
+ERROR_ILL_FORMED_PASSWORD
+1324 (0x52C)
+無法更新密碼。 為新密碼提供的值包含密碼中不允許的值。
+ERROR_PASSWORD_RESTRICTION
+1325 (0x52D)
+無法更新密碼。 為新密碼提供的值不符合網域的長度、複雜度或歷程記錄需求。
+ERROR_LOGON_FAILURE
+1326 (0x52E)
+使用者名稱或密碼不正確。
+ERROR_ACCOUNT_RESTRICTION
+1327 (0x52F)
+帳戶限制會防止此使用者登入。 例如：不允許空白密碼、登入時間受到限制，或已強制執行原則限制。
+ERROR_INVALID_LOGON_HOURS
+1328 (0x530)
+您的帳戶有時間限制，讓您立即無法登入。
+ERROR_INVALID_WORKSTATION
+1329 (0x531)
+不允許此使用者登入這部電腦。
+ERROR_PASSWORD_EXPIRED
+1330 (0x532)
+此帳戶的密碼已過期。
+ERROR_ACCOUNT_DISABLED
+1331 (0x533)
+此使用者無法登入，因為此帳戶目前已停用。
+ERROR_NONE_MAPPED
+1332 (0x534)
+未完成帳戶名稱和安全性識別碼之間的對應。
+ERROR_TOO_MANY_LUIDS_REQUESTED
+1333 (0x535)
+一次要求太多本機使用者識別碼 (LUID) 。
+ERROR_LUIDS_EXHAUSTED
+1334 (0x536)
+(LUID) 沒有其他本機使用者識別碼可用。
+ERROR_INVALID_SUB_AUTHORITY
+1335 (0x537)
+安全性識別碼的子授權部分對此特定用途無效。
+ERROR_INVALID_ACL
+1336 (0x538)
+(ACL) 結構的存取控制清單無效。
+ERROR_INVALID_SID
+1337 (0x539)
+安全性識別碼結構無效。
+ERROR_INVALID_SECURITY_DESCR
+1338 (0x53A)
+安全性描述元結構無效。
+ERROR_BAD_INHERITANCE_ACL
+1340 (0x53C)
+無法建置 ACE) (ACL) 或存取控制專案 (繼承的存取控制清單。
+ERROR_SERVER_DISABLED
+1341 (0x53D)
+伺服器目前已停用。
+ERROR_SERVER_NOT_DISABLED
+1342 (0x53E)
+伺服器目前已啟用。
+ERROR_INVALID_ID_AUTHORITY
+1343 (0x53F)
+提供的值是識別碼授權單位的無效值。
+ERROR_ALLOTTED_SPACE_EXCEEDED
+1344 (0x540)
+沒有更多記憶體可供安全性資訊更新使用。
+ERROR_INVALID_GROUP_ATTRIBUTES
+1345 (0x541)
+指定的屬性無效，或與整個群組的屬性不相容。
+ERROR_BAD_IMPERSONATION_LEVEL
+1346 (0x542)
+未提供所要求的模擬層，或所提供的模擬層不正確。
+ERROR_CANT_OPEN_ANONYMOUS
+1347 (0x543)
+無法開啟匿名層級安全性權杖。
+ERROR_BAD_VALIDATION_CLASS
+1348 (0x544)
+要求的驗證資訊類別無效。
+ERROR_BAD_TOKEN_TYPE
+1349 (0x545)
+權杖的類型不適合嘗試使用。
+ERROR_NO_SECURITY_ON_OBJECT
+1350 (0x546)
+無法在沒有相關聯安全性的物件上執行安全性作業。
+ERROR_CANT_ACCESS_DOMAIN_INFO
+1351 (0x547)
+無法從網域控制站讀取組態資訊，可能是因為電腦無法使用，或存取遭拒。
+ERROR_INVALID_SERVER_STATE
+1352 (0x548)
+安全性帳戶管理員 (SAM) 或本機安全性授權單位 (LSA) 伺服器處於錯誤狀態，無法執行安全性作業。
+ERROR_INVALID_DOMAIN_STATE
+1353 (0x549)
+網域處於錯誤狀態，無法執行安全性作業。
+ERROR_INVALID_DOMAIN_ROLE
+1354 (0x54A)
+此作業僅適用于網域的主要網域控制站。
+ERROR_NO_SUCH_DOMAIN
+1355 (0x54B)
+指定的網域不存在或連不上。
+ERROR_DOMAIN_EXISTS
+1356 (0x54C)
+指定的網域已經存在。
+ERROR_DOMAIN_LIMIT_EXCEEDED
+1357 (0x54D)
+嘗試超過每部伺服器的網域數目限制。
+ERROR_INTERNAL_DB_CORRUPTION
+1358 (0x54E)
+因為磁片上的嚴重媒體失敗或資料結構損毀，所以無法完成要求的作業。
+ERROR_INTERNAL_ERROR
+1359 (0x54F)
+發生內部錯誤。
+ERROR_GENERIC_NOT_MAPPED
+1360 (0x550)
+泛型存取類型包含在應該已對應至非泛型型別的存取遮罩中。
+ERROR_BAD_DESCRIPTOR_FORMAT
+1361 (0x551)
+安全性描述元的格式不正確， (絕對或自我相對) 。
+ERROR_NOT_LOGON_PROCESS
+1362 (0x552)
+要求的動作僅限於登入進程使用。 呼叫進程尚未註冊為登入進程。
+ERROR_LOGON_SESSION_EXISTS
+1363 (0x553)
+無法使用已使用中的識別碼來啟動新的登入會話。
+ERROR_NO_SUCH_PACKAGE
+1364 (0x554)
+指定的驗證套件未知。
+ERROR_BAD_LOGON_SESSION_STATE
+1365 (0x555)
+登入會話不是與要求之作業一致的狀態。
+ERROR_LOGON_SESSION_COLLISION
+1366 (0x556)
+登入會話識別碼已在使用中。
+ERROR_INVALID_LOGON_TYPE
+1367 (0x557)
+登入要求包含不正確登入類型值。
+ERROR_CANNOT_IMPERSONATE
+1368 (0x558)
+在從該管道讀取資料之前，無法使用具名管道來模擬。
+ERROR_RXACT_INVALID_STATE
+1369 (0x559)
+登錄子樹的交易狀態與要求的作業不相容。
+ERROR_RXACT_COMMIT_FAILURE
+1370 (0x55A)
+發生內部安全性資料庫損毀。
+ERROR_SPECIAL_ACCOUNT
+1371 (0x55B)
+無法在內建帳戶上執行這項作業。
+ERROR_SPECIAL_GROUP
+1372 (0x55C)
+無法在此內建的特殊群組上執行這項作業。
+ERROR_SPECIAL_USER
+1373 (0x55D)
+無法在此內建特殊使用者上執行這項作業。
+ERROR_MEMBERS_PRIMARY_GROUP
+1374 (0x55E)
+因為群組目前是使用者的主要群組，所以無法從群組中移除使用者。
+ERROR_TOKEN_ALREADY_IN_USE
+1375 (0x55F)
+權杖已在使用中作為主要權杖。
+ERROR_NO_SUCH_ALIAS
+1376 (0x560)
+指定的本機群組不存在。
+ERROR_MEMBER_NOT_IN_ALIAS
+1377 (0x561)
+指定的帳號名稱不是群組的成員。
+ERROR_MEMBER_IN_ALIAS
+1378 (0x562)
+指定的帳號名稱已經是群組的成員。
+ERROR_ALIAS_EXISTS
+1379 (0x563)
+指定的本機群組已經存在。
+ERROR_LOGON_NOT_GRANTED
+1380 (0x564)
+登入失敗︰未授與使用者在電腦上所要求的登入類型。
+ERROR_TOO_MANY_SECRETS
+1381 (0x565)
+已超過可能儲存在單一系統中的秘密數目上限。
+ERROR_SECRET_TOO_LONG
+1382 (0x566)
+秘密的長度超過允許的最大長度。
+ERROR_INTERNAL_DB_ERROR
+1383 (0x567)
+本機安全性授權單位資料庫包含內部不一致的情況。
+ERROR_TOO_MANY_CONTEXT_IDS
+1384 (0x568)
+在登入嘗試期間，使用者的安全性內容累積太多安全性識別碼。
+ERROR_LOGON_TYPE_NOT_GRANTED
+1385 (0x569)
+登入失敗︰未授與使用者在電腦上所要求的登入類型。
+ERROR_NT_CROSS_ENCRYPTION_REQUIRED
+1386 (0x56A)
+需要交叉加密的密碼才能變更使用者密碼。
+ERROR_NO_SUCH_MEMBER
+1387 (0x56B)
+成員無法加入或從本機群組中移除，因為成員不存在。
+ERROR_INVALID_MEMBER
+1388 (0x56C)
+無法將新的成員新增至本機群組，因為成員的帳戶類型錯誤。
+ERROR_TOO_MANY_SIDS
+1389 (0x56D)
+已指定太多安全性識別碼。
+ERROR_LM_CROSS_ENCRYPTION_REQUIRED
+1390 (0x56E)
+必須有交叉加密的密碼，才能變更此使用者密碼。
+ERROR_NO_INHERITANCE
+1391 (0x56F)
+表示 ACL 不包含可繼承的元件。
+ERROR_FILE_CORRUPT
+1392 (0x570)
+檔案或目錄已損毀且無法讀取。
+ERROR_DISK_CORRUPT
+1393 (0x571)
+磁片結構已損毀且無法讀取。
+ERROR_NO_USER_SESSION_KEY
+1394 (0x572)
+指定的登入會話沒有使用者工作階段金鑰。
+ERROR_LICENSE_QUOTA_EXCEEDED
+1395 (0x573)
+正在存取的服務已獲得特定數目的連線授權。 目前無法再連線至服務，因為服務可接受的連線數目已達上限。
+ERROR_WRONG_TARGET_NAME
+1396 (0x574)
+目標帳戶名稱不正確。
+ERROR_MUTUAL_AUTH_FAILED
+1397 (0x575)
+相互驗證失敗。 伺服器的密碼已過期，位於網域控制站。
+ERROR_TIME_SKEW
+1398 (0x576)
+用戶端和伺服器之間有時間與/或日期差異。
+ERROR_CURRENT_DOMAIN_NOT_ALLOWED
+1399 (0x577)
+此作業無法在目前的網域上執行。
+ERROR_INVALID_WINDOW_HANDLE
+1400 (0x578)
+不正確視窗控制碼。
+ERROR_INVALID_MENU_HANDLE
+1401 (0x579)
+不正確功能表控制碼。
+ERROR_INVALID_CURSOR_HANDLE
+1402 (0x57A)
+資料指標控制碼無效。
+ERROR_INVALID_ACCEL_HANDLE
+1403 (0x57B)
+不正確快速鍵資料表控制碼。
+ERROR_INVALID_HOOK_HANDLE
+1404 (0x57C)
+不正確攔截控制碼。
+ERROR_INVALID_DWP_HANDLE
+1405 (0x57D)
+多視窗位置結構的控制碼無效。
+ERROR_TLW_WITH_WSCHILD
+1406 (0x57E)
+無法建立最上層子視窗。
+ERROR_CANNOT_FIND_WND_CLASS
+1407 (0x57F)
+找不到視窗類別。
+ERROR_WINDOW_OF_OTHER_THREAD
+1408 (0x580)
+不正確視窗;它屬於其他執行緒。
+ERROR_HOTKEY_ALREADY_REGISTERED
+1409 (0x581)
+熱鍵已註冊。
+ERROR_CLASS_ALREADY_EXISTS
+1410 (0x582)
+類別已經存在。
+ERROR_CLASS_DOES_NOT_EXIST
+1411 (0x583)
+類別不存在。
+ERROR_CLASS_HAS_WINDOWS
+1412 (0x584)
+類別仍然有開啟的視窗。
+ERROR_INVALID_INDEX
+1413 (0x585)
+不正確索引。
+ERROR_INVALID_ICON_HANDLE
+1414 (0x586)
+不正確圖示控制碼。
+ERROR_PRI加值稅E_DIALOG_INDEX
+1415 (0x587)
+使用私用 DIALOG 視窗字組。
+ERROR_LISTBOX_ID_NOT_FOUND
+1416 (0x588)
+找不到清單方塊識別碼。
+ERROR_NO_WILDCARD_CHARACTERS
+1417 (0x589)
+找不到萬用字元。
+ERROR_CLIPBOARD_NOT_OPEN
+1418 (0x58A)
+執行緒未開啟剪貼簿。
+ERROR_HOTKEY_NOT_REGISTERED
+1419 (0x58B)
+未註冊熱鍵。
+ERROR_WINDOW_NOT_DIALOG
+1420 (0x58C)
+視窗不是有效的對話方塊視窗。
+ERROR_CONTROL_ID_NOT_FOUND
+1421 (0x58D)
+找不到控制項識別碼。
+ERROR_INVALID_COMBOBOX_MESSAGE
+1422 (0x58E)
+下拉式方塊的訊息無效，因為它沒有編輯控制項。
+ERROR_WINDOW_NOT_COMBOBOX
+1423 (0x58F)
+視窗不是下拉式方塊。
+ERROR_INVALID_EDIT_HEIGHT
+1424 (0x590)
+高度必須小於 256。
+ERROR_DC_NOT_FOUND
+1425 (0x591)
+DC) 控制碼 (裝置內容無效。
+ERROR_INVALID_HOOK_FILTER
+1426 (0x592)
+不正確攔截程式類型。
+ERROR_INVALID_FILTER_PROC
+1427 (0x593)
+不正確攔截程式。
+ERROR_HOOK_NEEDS_HMOD
+1428 (0x594)
+在沒有模組控制碼的情況下，無法設定非本機攔截。
+ERROR_GLOBAL_ONLY_HOOK
+1429 (0x595)
+此攔截程式只能全域設定。
+ERROR_JOURNAL_HOOK_SET
+1430 (0x596)
+日誌攔截程式已安裝。
+ERROR_HOOK_NOT_INSTALLED
+1431 (0x597)
+未安裝攔截程式。
+ERROR_INVALID_LB_MESSAGE
+1432 (0x598)
+單一選取清單方塊的訊息無效。
+ERROR_SETCOUNT_ON_BAD_LB
+1433 (0x599)
+LB_SETCOUNT傳送至非延遲清單方塊。
+ERROR_LB_WITHOUT_TABSTOPS
+1434 (0x59A)
+此清單方塊不支援定位停駐點。
+ERROR_DESTROY_OBJECT_OF_OTHER_THREAD
+1435 (0x59B)
+無法終結另一個執行緒所建立的物件。
+ERROR_CHILD_WINDOW_MENU
+1436 (0x59C)
+子視窗不能有功能表。
+ERROR_NO_SYSTEM_MENU
+1437 (0x59D)
+視窗沒有系統功能表。
+ERROR_INVALID_MSGBOX_STYLE
+1438 (0x59E)
+不正確訊息方塊樣式。
+ERROR_INVALID_SPI_VALUE
+1439 (0x59F)
+全系統 (SPI_*) 參數無效。
+ERROR_SCREEN_ALREADY_LOCKED
+1440 (0x5A0)
+螢幕已鎖定。
+ERROR_HWNDS_HAVE_DIFF_PARENT
+1441 (0x5A1)
+多個視窗位置結構中視窗的所有控制碼都必須具有相同的父代。
+ERROR_NOT_CHILD_WINDOW
+1442 (0x5A2)
+視窗不是子視窗。
+ERROR_INVALID_GW_COMMAND
+1443 (0x5A3)
+不正確 GW_* 命令。
+ERROR_INVALID_THREAD_ID
+1444 (0x5A4)
+執行緒識別碼無效。
+ERROR_NON_MDICHILD_WINDOW
+1445 (0x5A5)
+無法從非多文檔介面的視窗處理訊息， (MDI) 視窗。
+ERROR_POPUP_ALREADY_ACTIVE
+1446 (0x5A6)
+快顯功能表已在使用中。
+ERROR_NO_SCROLLBARS
+1447 (0x5A7)
+視窗沒有捲軸。
+ERROR_INVALID_SCROLLBAR_RANGE
+1448 (0x5A8)
+捲軸範圍不能大於 MAXLONG。
+ERROR_INVALID_SHOWWIN_COMMAND
+1449 (0x5A9)
+無法以指定的方式顯示或移除視窗。
+ERROR_NO_SYSTEM_RESOURCES
+1450 (0x5AA)
+系統資源不足，無法完成所要求的服務。
+ERROR_NONPAGED_SYSTEM_RESOURCES
+1451 (0x5AB)
+系統資源不足，無法完成所要求的服務。
+ERROR_PAGED_SYSTEM_RESOURCES
+1452 (0x5AC)
+系統資源不足，無法完成所要求的服務。
+ERROR_WORKING_SET_QUOTA
+1453 (0x5AD)
+配額不足，無法完成所要求的服務。
+ERROR_PAGEFILE_QUOTA
+1454 (0x5AE)
+配額不足，無法完成所要求的服務。
+ERROR_COMMITMENT_LIMIT
+1455 (0x5AF)
+分頁檔案太小，無法完成此作業。
+ERROR_MENU_ITEM_NOT_FOUND
+1456 (0x5B0)
+找不到功能表項目。
+ERROR_INVALID_KEYBOARD_HANDLE
+1457 (0x5B1)
+鍵盤配置控制碼無效。
+ERROR_HOOK_TYPE_NOT_ALLOWED
+1458 (0x5B2)
+不允許攔截類型。
+ERROR_REQUIRES_INTERACTIVE_WINDOWSTATION
+1459 (0x5B3)
+這項作業需要互動式視窗月臺。
+ERROR_TIMEOUT
+1460 (0x5B4)
+此作業傳回的原因是逾時期限已過期。
+ERROR_INVALID_MONITOR_HANDLE
+1461 (0x5B5)
+不正確監視控制碼。
+ERROR_INCORRECT_SIZE
+1462 (0x5B6)
+大小引數不正確。
+ERROR_SYMLINK_CLASS_DISABLED
+1463 (0x5B7)
+符號連結無法遵循，因為其類型已停用。
+ERROR_SYMLINK_NOT_SUPPORTED
+1464 (0x5B8)
+此應用程式不支援符號連結上的目前作業。
+ERROR_XML_PARSE_ERROR
+1465 (0x5B9)
+Windows 無法剖析要求的 XML 資料。
+ERROR_XMLDSIG_ERROR
+1466 (0x5BA)
+處理 XML 數位簽章時發生錯誤。
+ERROR_RESTART_APPLICATION
+1467 (0x5BB)
+此應用程式必須重新開機。
+ERROR_WRONG_COMPARTMENT
+1468 (0x5BC)
+呼叫端在錯誤的路由區間中提出連線要求。
+ERROR_AUTHIP_FAILURE
+1469 (0x5BD)
+嘗試連線到遠端主機時發生 AuthIP 失敗。
+ERROR_NO_NVRAM_RESOURCES
+1470 (0x5BE)
+NVRAM 資源不足，無法完成所要求的服務。 可能需要重新開機。
+ERROR_NOT_GUI_PROCESS
+1471 (0x5BF)
+無法完成要求的作業，因為指定的進程不是 GUI 進程。
+ERROR_EVENTLOG_FILE_CORRUPT
+1500 (0x5DC)
+事件記錄檔已損毀。
+ERROR_EVENTLOG_CANT_START
+1501 (0x5DD)
+無法開啟事件記錄檔，因此事件記錄服務並未啟動。
+ERROR_LOG_FILE_FULL
+1502 (0x5DE)
+事件記錄檔已滿。
+ERROR_EVENTLOG_FILE_CHANGED
+1503 (0x5DF)
+讀取作業之間的事件記錄檔已變更。
+ERROR_INVALID_TASK_NAME
+1550 (0x60E)
+指定的工作名稱無效。
+ERROR_INVALID_TASK_INDEX
+1551 (0x60F)
+指定的工作索引無效。
+ERROR_THREAD_ALREADY_IN_TASK
+1552 (0x610)
+指定的執行緒已經聯結工作。
+ERROR_INSTALL_SERVICE_FAILURE
+1601 (0x641)
+無法存取 Windows Installer 服務。 如果 Windows Installer 未正確安裝，就會發生這種情況。 請連絡您的支援人員以取得協助。
+ERROR_INSTALL_USEREXIT
+1602 (0x642)
+使用者已取消安裝。
+ERROR_INSTALL_FAILURE
+1603 (0x643)
+安裝時發生嚴重錯誤。
+ERROR_INSTALL_SUSPEND
+1604 (0x644)
+安裝已暫停、不完整。
+ERROR_UNKNOWN_PRODUCT
+1605 (0x645)
+此動作僅適用于目前安裝的產品。
+ERROR_UNKNOWN_FEATURE
+1606 (0x646)
+未註冊功能識別碼。
+ERROR_UNKNOWN_COMPONENT
+1607 (0x647)
+未註冊元件識別碼。
+ERROR_UNKNOWN_PROPERTY
+1608 (0x648)
+未知的屬性。
+ERROR_INVALID_HANDLE_STATE
+1609 (0x649)
+控制碼處於無效狀態。
+ERROR_BAD_CONFIGURATION
+1610 (0x64A)
+此產品的設定資料已損毀。 請連絡您的支援人員。
+ERROR_INDEX_ABSENT
+1611 (0x64B)
+元件限定詞不存在。
+ERROR_INSTALL_SOURCE_ABSENT
+1612 (0x64C)
+此產品的安裝來源無法使用。 確認來源存在，而且您可以存取它。
+ERROR_INSTALL_PACKAGE_VERSION
+1613 (0x64D)
+Windows Installer 服務無法安裝此安裝套件。 您必須安裝包含較新版本 Windows Installer 服務的 Windows Service Pack。
+ERROR_PRODUCT_UNINSTALLED
+1614 (0x64E)
+解除安裝產品。
+ERROR_BAD_QUERY_SYNTAX
+1615 (0x64F)
+SQL 查詢語法無效或不受支援。
+ERROR_INVALID_FIELD
+1616 (0x650)
+記錄欄位不存在。
+ERROR_DEVICE_REMOVED
+1617 (0x651)
+裝置已移除。
+ERROR_INSTALL_ALREADY_RUNNING
+1618 (0x652)
+另一個安裝正在進行中。 請先完成該安裝，再繼續進行此安裝。
+ERROR_INSTALL_PACKAGE_OPEN_FAILED
+1619 (0x653)
+無法開啟此安裝套件。 確認套件存在且您可以存取它，或連絡應用程式廠商，以確認這是有效的 Windows Installer 套件。
+ERROR_INSTALL_PACKAGE_INVALID
+1620 (0x654)
+無法開啟此安裝套件。 請連絡應用程式廠商，確認這是有效的 Windows Installer 套件。
+ERROR_INSTALL_UI_FAILURE
+1621 (0x655)
+啟動 Windows Installer 服務使用者介面時發生錯誤。 請連絡您的支援人員。
+ERROR_INSTALL_LOG_FAILURE
+1622 (0x656)
+開啟安裝記錄檔時發生錯誤。 確認指定的記錄檔位置存在，而且您可以寫入該位置。
+ERROR_INSTALL_LANGUAGE_UNSUPPORTED
+1623 (0x657)
+您的系統不支援此安裝套件的語言。
+ERROR_INSTALL_TRANSFORM_FAILURE
+1624 (0x658)
+套用轉換時發生錯誤。 確認指定的轉換路徑有效。
+ERROR_INSTALL_PACKAGE_REJECTED
+1625 (0x659)
+系統原則禁止此安裝。 請連絡您的系統管理員。
+ERROR_FUNCTION_NOT_CALLED
+1626 (0x65A)
+無法執行函式。
+ERROR_FUNCTION_FAILED
+1627 (0x65B)
+函式在執行期間失敗。
+ERROR_INVALID_TABLE
+1628 (0x65C)
+指定的資料表無效或未知。
+ERROR_DATATYPE_MISMATCH
+1629 (0x65D)
+提供的資料類型錯誤。
+ERROR_UNSUPPORTED_TYPE
+1630 (0x65E)
+不支援此類型的資料。
+ERROR_CREATE_FAILED
+1631 (0x65F)
+Windows Installer 服務無法啟動。 請連絡您的支援人員。
+ERROR_INSTALL_TEMP_UNWRITABLE
+1632 (0x660)
+Temp 資料夾位於已滿或無法存取的磁片磁碟機上。 釋放磁片磁碟機上的空間，或確認您具有 Temp 資料夾的寫入權限。
+ERROR_INSTALL_PLATFORM_UNSUPPORTED
+1633 (0x661)
+此處理器類型不支援此安裝套件。 請連絡您的產品廠商。
+ERROR_INSTALL_NOTUSED
+1634 (0x662)
+此電腦上未使用的元件。
+ERROR_PATCH_PACKAGE_OPEN_FAILED
+1635 (0x663)
+無法開啟此更新套件。 確認更新套件存在且您可以存取它，或連絡應用程式廠商，以確認這是有效的 Windows Installer 更新套件。
+ERROR_PATCH_PACKAGE_INVALID
+1636 (0x664)
+無法開啟此更新套件。 請連絡應用程式廠商，確認這是有效的 Windows Installer 更新套件。
+ERROR_PATCH_PACKAGE_UNSUPPORTED
+1637 (0x665)
+Windows Installer 服務無法處理此更新套件。 您必須安裝包含較新版本 Windows Installer 服務的 Windows Service Pack。
+ERROR_PRODUCT_VERSION
+1638 (0x666)
+已安裝此產品的另一個版本。 無法繼續安裝這個版本。 若要設定或移除此產品的現有版本，請使用主控台上的新增/移除程式。
+ERROR_INVALID_COMMAND_LINE
+1639 (0x667)
+不正確命令列引數。 如需詳細的命令列說明，請參閱 Windows Installer SDK。
+ERROR_INSTALL_REMOTE_DISALLOWED
+1640 (0x668)
+只有系統管理員有權在終端機服務遠端會話期間新增、移除或設定伺服器軟體。 如果您想要在伺服器上安裝或設定軟體，請連絡網路系統管理員。
+ERROR_SUCCESS_REBOOT_INITIATED
+1641 (0x669)
+要求的作業已順利完成。 系統會重新開機，讓變更生效。
+ERROR_PATCH_TARGET_NOT_FOUND
+1642 (0x66A)
+Windows Installer 服務無法安裝升級，因為要升級的程式可能遺失，或升級可能會更新不同版本的程式。 確認要升級的程式存在於您的電腦上，而且您有正確的升級。
+ERROR_PATCH_PACKAGE_REJECTED
+1643 (0x66B)
+軟體限制原則不允許更新套件。
+ERROR_INSTALL_TRANSFORM_REJECTED
+1644 (0x66C)
+軟體限制原則不允許一或多個自訂。
+ERROR_INSTALL_REMOTE_PROHIBITED
+1645 (0x66D)
+Windows Installer 不允許從遠端桌面連線進行安裝。
+ERROR_PATCH_REMOVAL_UNSUPPORTED
+1646 (0x66E)
+不支援卸載更新套件。
+ERROR_UNKNOWN_PATCH
+1647 (0x66F)
+更新不會套用至此產品。
+ERROR_PATCH_NO_SEQUENCE
+1648 (0x670)
+找不到更新集的有效順序。
+ERROR_PATCH_REMOVAL_DISALLOWED
+1649 (0x671)
+原則不允許移除更新。
+ERROR_INVALID_PATCH_XML
+1650 (0x672)
+XML 更新資料無效。
+ERROR_PATCH_MANAGED_ADVERTISED_PRODUCT
+1651 (0x673)
+Windows Installer 不允許更新受管理的公告產品。 至少必須安裝產品一項功能，才能套用更新。
+ERROR_INSTALL_SERVICE_SAFEBOOT
+1652 (0x674)
+在安全模式中無法存取 Windows Installer 服務。 當您的電腦不是處於安全模式時，請再試一次，或者您可以使用系統還原將您的電腦傳回先前的良好狀態。
+ERROR_FAIL_FAST_EXCEPTION
+1653 (0x675)
+發生失敗的快速例外狀況。 不會叫用例外狀況處理常式，而且會立即終止進程。
+ERROR_INSTALL_REJECTED
+1654 (0x676)
+您嘗試執行的應用程式在此版本的 Windows 上不受支援。
+RPC_S_INVALID_STRING_BINDING
+1700 (0x6A4)
+字串系結無效。
+RPC_S_WRONG_KIND_OF_BINDING
+1701 (0x6A5)
+系結控制碼不是正確的類型。
+RPC_S_INVALID_BINDING
+1702 (0x6A6)
+系結控制碼無效。
+RPC_S_PROTSEQ_NOT_SUPPORTED
+1703 (0x6A7)
+不支援 RPC 通訊協定序列。
+RPC_S_INVALID_RPC_PROTSEQ
+1704 (0x6A8)
+RPC 通訊協定序列無效。
+RPC_S_INVALID_STRING_UUID
+1705 (0x6A9)
+(UUID) 字串通用唯一識別碼無效。
+RPC_S_INVALID_ENDPOINT_FORMAT
+1706 (0x6AA)
+端點格式無效。
+RPC_S_INVALID_NET_ADDR
+1707 (0x6AB)
+網路位址無效。
+RPC_S_NO_ENDPOINT_FOUND
+1708 (0x6AC)
+找不到端點。
+RPC_S_INVALID_TIMEOUT
+1709 (0x6AD)
+逾時值無效。
+RPC_S_OBJECT_NOT_FOUND
+1710 (0x6AE)
+找不到 UUID) (物件通用唯一識別碼。
+RPC_S_ALREADY_REGISTERED
+1711 (0x6AF)
+已註冊 UUID (UUID) 物件通用唯一識別碼。
+RPC_S_TYPE_ALREADY_REGISTERED
+1712 (0x6B0)
+(UUID) 類型通用唯一識別碼已註冊。
+RPC_S_ALREADY_LISTENING
+1713 (0x6B1)
+RPC 伺服器已經接聽。
+RPC_S_NO_PROTSEQS_REGISTERED
+1714 (0x6B2)
+尚未註冊通訊協定序列。
+RPC_S_NOT_LISTENING
+1715 (0x6B3)
+RPC 伺服器未接聽。
+RPC_S_UNKNOWN_MGR_TYPE
+1716 (0x6B4)
+管理員類型未知。
+RPC_S_UNKNOWN_IF
+1717 (0x6B5)
+介面未知。
+RPC_S_NO_BINDINGS
+1718 (0x6B6)
+沒有系結。
+RPC_S_NO_PROTSEQS
+1719 (0x6B7)
+沒有通訊協定序列。
+RPC_S_CANT_CREATE_ENDPOINT
+1720 (0x6B8)
+無法建立端點。
+RPC_S_OUT_OF_RESOURCES
+1721 (0x6B9)
+沒有足夠的資源可用來完成這項作業。
+RPC_S_SERVER_UNAVAILABLE
+1722 (0x6BA)
+RPC 伺服器無法使用。
+RPC_S_SERVER_TOO_BUSY
+1723 (0x6BB)
+RPC 伺服器太忙碌而無法完成這項作業。
+RPC_S_INVALID_NETWORK_OPTIONS
+1724 (0x6BC)
+網路選項無效。
+RPC_S_NO_CALL_ACTIVE
+1725 (0x6BD)
+此執行緒上沒有作用中的遠端程序呼叫。
+RPC_S_CALL_FAILED
+1726 (0x6BE)
+遠端程序呼叫失敗。
+RPC_S_CALL_FAILED_DNE
+1727 (0x6BF)
+遠端程序呼叫失敗且未執行。
+RPC_S_PROTOCOL_ERROR
+1728 (0x6C0)
+發生遠端程序呼叫 (RPC) 通訊協定錯誤。
+RPC_S_PROXY_ACCESS_DENIED
+1729 (0x6C1)
+拒絕對 HTTP Proxy 的存取。
+RPC_S_UNSUPPORTED_TRANS_SYN
+1730 (0x6C2)
+RPC 伺服器不支援傳輸語法。
+RPC_S_UNSUPPORTED_TYPE
+1732 (0x6C4)
+不支援通用唯一識別碼 (UUID) 類型。
+RPC_S_INVALID_TAG
+1733 (0x6C5)
+標記無效。
+RPC_S_INVALID_BOUND
+1734 (0x6C6)
+陣列界限無效。
+RPC_S_NO_ENTRY_NAME
+1735 (0x6C7)
+系結不包含專案名稱。
+RPC_S_INVALID_NAME_SYNTAX
+1736 (0x6C8)
+名稱語法無效。
+RPC_S_UNSUPPORTED_NAME_SYNTAX
+1737 (0x6C9)
+不支援名稱語法。
+RPC_S_UUID_NO_ADDRESS
+1739 (0x6CB)
+沒有網路位址可用來建構通用唯一識別碼 (UUID) 。
+RPC_S_DUPLICATE_ENDPOINT
+1740 (0x6CC)
+端點是重複的。
+RPC_S_UNKNOWN_AUTHN_TYPE
+1741 (0x6CD)
+驗證類型未知。
+RPC_S_MAX_CALLS_TOO_SMALL
+1742 (0x6CE)
+呼叫數目上限太小。
+RPC_S_STRING_TOO_LONG
+1743 (0x6CF)
+字串太長。
+RPC_S_PROTSEQ_NOT_FOUND
+1744 (0x6D0)
+找不到 RPC 通訊協定序列。
+RPC_S_PROCNUM_OUT_OF_RANGE
+1745 (0x6D1)
+程式編號超出範圍。
+RPC_S_BINDING_HAS_NO_AUTH
+1746 (0x6D2)
+系結不包含任何驗證資訊。
+RPC_S_UNKNOWN_AUTHN_SERVICE
+1747 (0x6D3)
+驗證服務未知。
+RPC_S_UNKNOWN_AUTHN_LEVEL
+1748 (0x6D4)
+驗證層級未知。
+RPC_S_INVALID_AUTH_IDENTITY
+1749 (0x6D5)
+安全性內容無效。
+RPC_S_UNKNOWN_AUTHZ_SERVICE
+1750 (0x6D6)
+授權服務未知。
+EPT_S_INVALID_ENTRY
+1751 (0x6D7)
+專案無效。
+EPT_S_CANT_PERFORM_OP
+1752 (0x6D8)
+伺服器端點無法執行作業。
+EPT_S_NOT_REGISTERED
+1753 (0x6D9)
+端點對應程式中已沒有可用的端點。
+RPC_S_NOTHING_TO_EXPORT
+1754 (0x6DA)
+尚未匯出任何介面。
+RPC_S_INCOMPLETE_NAME
+1755 (0x6DB)
+專案名稱不完整。
+RPC_S_INVALID_VERS_OPTION
+1756 (0x6DC)
+版本選項無效。
+RPC_S_NO_MORE_MEMBERS
+1757 (0x6DD)
+沒有其他成員。
+RPC_S_NOT_ALL_OBJS_UNEXPORTED
+1758 (0x6DE)
+沒有可取消匯出的動作。
+RPC_S_INTERFACE_NOT_FOUND
+1759 (0x6DF)
+找不到介面。
+RPC_S_ENTRY_ALREADY_EXISTS
+1760 (0x6E0)
+專案已經存在。
+RPC_S_ENTRY_NOT_FOUND
+1761 (0x6E1)
+找不到專案。
+RPC_S_NAME_SERVICE_UNAVAILABLE
+1762 (0x6E2)
+名稱服務無法使用。
+RPC_S_INVALID_NAF_ID
+1763 (0x6E3)
+網路位址系列無效。
+RPC_S_CANNOT_SUPPORT
+1764 (0x6E4)
+不支援要求的作業。
+RPC_S_NO_CONTEXT_AVAILABLE
+1765 (0x6E5)
+不允許模擬的安全性內容。
+RPC_S_INTERNAL_ERROR
+1766 (0x6E6)
+遠端程序呼叫 (RPC) 發生內部錯誤。
+RPC_S_ZERO_DIVIDE
+1767 (0x6E7)
+RPC 伺服器嘗試以零除整數。
+RPC_S_ADDRESS_ERROR
+1768 (0x6E8)
+RPC 伺服器發生定址錯誤。
+RPC_S_FP_DIV_ZERO
+1769 (0x6E9)
+RPC 伺服器上的浮點運算導致除以零。
+RPC_S_FP_UNDERFLOW
+1770 (0x6EA)
+RPC 伺服器發生浮點下溢。
+RPC_S_FP_OVERFLOW
+1771 (0x6EB)
+RPC 伺服器發生浮點溢位。
+RPC_X_NO_MORE_ENTRIES
+1772 (0x6EC)
+自動控制碼系結可用的 RPC 伺服器清單已用盡。
+RPC_X_SS_CHAR_TRANS_OPEN_FAIL
+1773 (0x6ED)
+無法開啟字元轉譯資料表檔案。
+RPC_X_SS_CHAR_TRANS_SHORT_FILE
+1774 (0x6EE)
+包含字元轉譯資料表的檔案少於 512 個位元組。
+RPC_X_SS_IN_Null_CONTEXT
+1775 (0x6EF)
+在遠端程序呼叫期間，從用戶端傳遞至主機的 Null 內容控制碼。
+RPC_X_SS_CONTEXT_DAMAGED
+1777 (0x6F1)
+在遠端程序呼叫期間，內容控制碼已變更。
+RPC_X_SS_HANDLES_MISMATCH
+1778 (0x6F2)
+傳遞至遠端程序呼叫的系結控制碼不相符。
+RPC_X_SS_CANNOT_GET_CALL_HANDLE
+1779 (0x6F3)
+存根無法取得遠端程序呼叫控制碼。
+RPC_X_Null_REF_POINTER
+1780 (0x6F4)
+Null 參考指標已傳遞至存根。
+RPC_X_ENUM_VALUE_OUT_OF_RANGE
+1781 (0x6F5)
+列舉值超出範圍。
+RPC_X_BYTE_COUNT_TOO_SMALL
+1782 (0x6F6)
+位元組計數太小。
+RPC_X_BAD_STUB_DATA
+1783 (0x6F7)
+存根收到不正確的資料。
+ERROR_INVALID_USER_BUFFER
+1784 (0x6F8)
+提供的使用者緩衝區對要求的作業無效。
+ERROR_UNRECOGNIZED_MEDIA
+1785 (0x6F9)
+無法辨識磁片媒體。 它可能不會格式化。
+ERROR_NO_TRUST_LSA_SECRET
+1786 (0x6FA)
+工作站沒有信任秘密。
+ERROR_NO_TRUST_SAM_ACCOUNT
+1787 (0x6FB)
+伺服器上的安全性資料庫沒有此工作站信任關係的電腦帳戶。
+ERROR_TRUSTED_DOMAIN_FAILURE
+1788 (0x6FC)
+主域與信任網域之間的信任關係失敗。
+ERROR_TRUSTED_RELATIONSHIP_FAILURE
+1789 (0x6FD)
+此工作站和主要網域間的信任關係失敗。
+ERROR_TRUST_FAILURE
+1790 (0x6FE)
+網路登入失敗。
+RPC_S_CALL_IN_PROGRESS
+1791 (0x6FF)
+此執行緒已經在進行遠端程序呼叫。
+ERROR_NETLOGON_NOT_STARTED
+1792 (0x700)
+嘗試登入，但未啟動網路登入服務。
+ERROR_ACCOUNT_EXPIRED
+1793 (0x701)
+使用者帳戶已過期。
+ERROR_REDIRECTOR_HAS_OPEN_HANDLES
+1794 (0x702)
+重新導向器正在使用中，而且無法卸載。
+ERROR_PRINTER_DRIVER_ALREADY_INSTALLED
+1795 (0x703)
+已安裝指定的印表機驅動程式。
+ERROR_UNKNOWN_PORT
+1796 (0x704)
+指定的埠未知。
+ERROR_UNKNOWN_PRINTER_DRIVER
+1797 (0x705)
+印表機驅動程式未知。
+ERROR_UNKNOWN_PRINTPROCESSOR
+1798 (0x706)
+列印處理器未知。
+ERROR_INVALID_SEPARATOR_FILE
+1799 (0x707)
+指定的分隔符號檔案無效。
+ERROR_INVALID_PRIORITY
+1800 (0x708)
+指定的優先權無效。
+ERROR_INVALID_PRINTER_NAME
+1801 (0x709)
+印表機名稱無效。
+ERROR_PRINTER_ALREADY_EXISTS
+1802 (0x70A)
+印表機已經存在。
+ERROR_INVALID_PRINTER_COMMAND
+1803 (0x70B)
+印表機命令無效。
+ERROR_INVALID_DATATYPE
+1804 (0x70C)
+指定的資料類型無效。
+ERROR_INVALID_ENVIRONMENT
+1805 (0x70D)
+指定的環境無效。
+RPC_S_NO_MORE_BINDINGS
+1806 (0x70E)
+沒有其他系結。
+ERROR_NOLOGON_INTERDOMAIN_TRUST_ACCOUNT
+1807 (0x70F)
+使用的帳戶是網域間信任帳戶。 使用您的全域使用者帳戶或本機使用者帳戶來存取此伺服器。
+ERROR_NOLOGON_WORKSTATION_TRUST_ACCOUNT
+1808 (0x710)
+使用的帳戶是電腦帳戶。 使用您的全域使用者帳戶或本機使用者帳戶來存取此伺服器。
+ERROR_NOLOGON_SERVER_TRUST_ACCOUNT
+1809 (0x711)
+所使用的帳戶是伺服器信任帳戶。 使用您的全域使用者帳戶或本機使用者帳戶來存取此伺服器。
+ERROR_DOMAIN_TRUST_INCONSISTENT
+1810 (0x712)
+所指定網域的名稱或安全性識別碼 (SID) ，與該網域的信任資訊不一致。
+ERROR_SERVER_HAS_OPEN_HANDLES
+1811 (0x713)
+伺服器正在使用中，而且無法卸載。
+ERROR_RESOURCE_DATA_NOT_FOUND
+1812 (0x714)
+指定的影像檔未包含資源區段。
+ERROR_RESOURCE_TYPE_NOT_FOUND
+1813 (0x715)
+在影像檔案中找不到指定的資源類型。
+ERROR_RESOURCE_NAME_NOT_FOUND
+1814 (0x716)
+在影像檔案中找不到指定的資源名稱。
+ERROR_RESOURCE_LANG_NOT_FOUND
+1815 (0x717)
+在影像檔案中找不到指定的資源語言識別項。
+ERROR_NOT_ENOUGH_QUOTA
+1816 (0x718)
+配額不足，無法處理此命令。
+RPC_S_NO_INTERFACES
+1817 (0x719)
+尚未註冊任何介面。
+RPC_S_CALL_CANCELLED
+1818 (0x71A)
+遠端程序呼叫已取消。
+RPC_S_BINDING_INCOMPLETE
+1819 (0x71B)
+系結控制碼不包含所有必要的資訊。
+RPC_S_COMM_FAILURE
+1820 (0x71C)
+遠端程序呼叫期間發生通訊失敗。
+RPC_S_UNSUPPORTED_AUTHN_LEVEL
+1821 (0x71D)
+不支援要求的驗證層級。
+RPC_S_NO_PRINC_NAME
+1822 (0x71E)
+未註冊主體名稱。
+RPC_S_NOT_RPC_ERROR
+1823 (0x71F)
+指定的錯誤不是有效的 Windows RPC 錯誤碼。
+RPC_S_UUID_LOCAL_ONLY
+1824 (0x720)
+只有在這部電腦上才有效的 UUID 已配置。
+RPC_S_SEC_PKG_ERROR
+1825 (0x721)
+發生安全性套件特定錯誤。
+RPC_S_NOT_CANCELLED
+1826 (0x722)
+執行緒未取消。
+RPC_X_INVALID_ES_ACTION
+1827 (0x723)
+編碼/解碼控制碼上的作業無效。
+RPC_X_WRONG_ES_VERSION
+1828 (0x724)
+序列化封裝不相容的版本。
+RPC_X_WRONG_STUB_VERSION
+1829 (0x725)
+RPC 存根不相容的版本。
+RPC_X_INVALID_PIPE_OBJECT
+1830 (0x726)
+RPC 管道物件無效或損毀。
+RPC_X_WRONG_PIPE_ORDER
+1831 (0x727)
+在 RPC 管道物件上嘗試了不正確作業。
+RPC_X_WRONG_PIPE_VERSION
+1832 (0x728)
+不支援的 RPC 管道版本。
+RPC_S_COOKIE_AUTH_FAILED
+1833 (0x729)
+HTTP Proxy 伺服器拒絕連線，因為 Cookie 驗證失敗。
+RPC_S_GROUP_MEMBER_NOT_FOUND
+1898 (0x76A)
+找不到群組成員。
+EPT_S_CANT_CREATE
+1899 (0x76B)
+無法建立端點對應程式資料庫專案。
+RPC_S_INVALID_OBJECT
+1900 (0x76C)
+UUID) (物件通用唯一識別碼是 nil UUID。
+ERROR_INVALID_TIME
+1901 (0x76D)
+指定的時間無效。
+ERROR_INVALID_FORM_NAME
+1902 (0x76E)
+指定的表單名稱無效。
+ERROR_INVALID_FORM_SIZE
+1903 (0x76F)
+指定的表單大小無效。
+ERROR_ALREADY_WAITING
+1904 (0x770)
+指定的印表機控制碼已經等候。
+ERROR_PRINTER_DELETED
+1905 (0x771)
+指定的印表機已刪除。
+ERROR_INVALID_PRINTER_STATE
+1906 (0x772)
+印表機的狀態無效。
+ERROR_PASSWORD_MUST_CHANGE
+1907 (0x773)
+登入之前，必須先變更使用者的密碼。
+ERROR_DOMAIN_CONTROLLER_NOT_FOUND
+1908 (0x774)
+找不到此網域的網域控制站。
+ERROR_ACCOUNT_LOCKED_OUT
+1909 (0x775)
+參考的帳戶目前已鎖定，而且可能無法登入。
+OR_INVALID_OXID
+1910 (0x776)
+找不到指定的物件匯出工具。
+OR_INVALID_OID
+1911 (0x777)
+找不到指定的物件。
+OR_INVALID_SET
+1912 (0x778)
+找不到指定的物件解析程式集。
+RPC_S_SEND_INCOMPLETE
+1913 (0x779)
+某些資料仍會保留在要求緩衝區中傳送。
+RPC_S_INVALID_ASYNC_HANDLE
+1914 (0x77A)
+不正確非同步遠端程序呼叫控制碼。
+RPC_S_INVALID_ASYNC_CALL
+1915 (0x77B)
+此作業的非同步 RPC 呼叫控制碼無效。
+RPC_X_PIPE_CLOSED
+1916 (0x77C)
+RPC 管道物件已經關閉。
+RPC_X_PIPE_DISCIPLINE_ERROR
+1917 (0x77D)
+在處理所有管道之前，RPC 呼叫已完成。
+RPC_X_PIPE_EMPTY
+1918 (0x77E)
+RPC 管道不會再使用任何資料。
+ERROR_NO_SITENAME
+1919 (0x77F)
+此電腦沒有網站名稱可用。
+ERROR_CANT_ACCESS_FILE
+1920 (0x780)
+系統無法存取檔案。
+ERROR_CANT_RESOLVE_FILENAME
+1921 (0x781)
+系統無法解析檔案名。
+RPC_S_ENTRY_TYPE_MISMATCH
+1922 (0x782)
+專案不是預期的類型。
+RPC_S_NOT_ALL_OBJS_EXPORTED
+1923 (0x783)
+並非所有物件 UUID 都可以匯出至指定的專案。
+RPC_S_INTERFACE_NOT_EXPORTED
+1924 (0x784)
+介面無法匯出至指定的專案。
+RPC_S_PROFILE_NOT_ADDED
+1925 (0x785)
+無法新增指定的設定檔專案。
+RPC_S_PRF_ELT_NOT_ADDED
+1926 (0x786)
+無法加入指定的設定檔專案。
+RPC_S_PRF_ELT_NOT_REMOVED
+1927 (0x787)
+無法移除指定的設定檔專案。
+RPC_S_GRP_ELT_NOT_ADDED
+1928 (0x788)
+無法加入群組專案。
+RPC_S_GRP_ELT_NOT_REMOVED
+1929 (0x789)
+無法移除群組專案。
+ERROR_KM_DRIVER_BLOCKED
+1930 (0x78A)
+印表機驅動程式與封鎖 NT 4.0 驅動程式的電腦上啟用的原則不相容。
+ERROR_CONTEXT_EXPIRED
+1931 (0x78B)
+內容已過期，無法再使用。
+ERROR_PER_USER_TRUST_QUOTA_EXCEEDED
+1932 (0x78C)
+已超過目前使用者的委派信任建立配額。
+ERROR_ALL_USER_TRUST_QUOTA_EXCEEDED
+1933 (0x78D)
+已超過委派的信任建立配額總計。
+ERROR_USER_DELETE_TRUST_QUOTA_EXCEEDED
+1934 (0x78E)
+已超過目前使用者的委派信任刪除配額。
+ERROR_AUTHENTICATION_FIREWALL_FAILED
+1935 (0x78F)
+您登入的電腦受到驗證防火牆的保護。 不允許指定的帳號向電腦進行驗證。
+ERROR_REMOTE_PRINT_CONNECTIONS_BLOCKED
+1936 (0x790)
+列印多工緩衝處理器的遠端連線會遭到電腦上設定的原則所封鎖。
+ERROR_NTLM_BLOCKED
+1937 (0x791)
+驗證失敗，因為 NTLM 驗證已停用。
+ERROR_PASSWORD_CHANGE_REQUIRED
+1938 (0x792)
+登入失敗：EAS 原則要求使用者必須先變更其密碼，才能執行此作業。
+ERROR_INVALID_PIXEL_FORMAT
+2000 (0x7D0)
+像素格式無效。
+ERROR_BAD_DRIVER
+2001 (0x7D1)
+指定的驅動程式無效。
+ERROR_INVALID_WINDOW_STYLE
+2002 (0x7D2)
+此作業的視窗樣式或類別屬性無效。
+ERROR_METAFILE_NOT_SUPPORTED
+2003 (0x7D3)
+不支援要求的中繼檔作業。
+ERROR_TRANSFORM_NOT_SUPPORTED
+2004 (0x7D4)
+不支援要求的轉換作業。
+ERROR_CLIPPING_NOT_SUPPORTED
+2005 (0x7D5)
+不支援要求的裁剪作業。
+ERROR_INVALID_CMM
+2010 (0x7DA)
+指定的色彩管理模組無效。
+ERROR_INVALID_PROFILE
+2011 (0x7DB)
+指定的色彩設定檔無效。
+ERROR_TAG_NOT_FOUND
+2012 (0x7DC)
+找不到指定的標記。
+ERROR_TAG_NOT_PRESENT
+2013 (0x7DD)
+必要的標籤不存在。
+ERROR_DUPLICATE_TAG
+2014 (0x7DE)
+指定的標記已經存在。
+ERROR_PROFILE_NOT_ASSOCIATED_WITH_DEVICE
+2015 (0x7DF)
+指定的色彩設定檔與指定的裝置無關。
+ERROR_PROFILE_NOT_FOUND
+2016 (0x7E0)
+找不到指定的色彩設定檔。
+ERROR_INVALID_COLORSPACE
+2017 (0x7E1)
+指定的色彩空間無效。
+ERROR_ICM_NOT_ENABLED
+2018 (0x7E2)
+影像色彩管理未啟用。
+ERROR_DELETING_ICM_XFORM
+2019 (0x7E3)
+刪除色彩轉換時發生錯誤。
+ERROR_INVALID_TRANSFORM
+2020 (0x7E4)
+指定的色彩轉換無效。
+ERROR_COLORSPACE_MISMATCH
+2021 (0x7E5)
+指定的轉換不符合點陣圖的色彩空間。
+ERROR_INVALID_COLORINDEX
+2022 (0x7E6)
+設定檔中沒有指定的具名色彩索引。
+ERROR_PROFILE_DOES_NOT_MATCH_DEVICE
+2023 (0x7E7)
+指定的設定檔適用于與指定裝置類型不同的裝置。
+ERROR_CONNECTED_OTHER_PASSWORD
+2108 (0x83C)
+已成功進行網路連線，但使用者必須提示輸入密碼，而不是原本指定的密碼。
+ERROR_CONNECTED_OTHER_PASSWORD_DEFAULT
+2109 (0x83D)
+已成功使用預設認證進行網路連線。
+ERROR_BAD_USERNAME
+2202 (0x89A)
+指定的使用者名稱無效。
+ERROR_NOT_CONNECTED
+2250 (0x8CA)
+此網路連線不存在。
+ERROR_OPEN_FILES
+2401 (0x961)
+此網路連線已開啟檔案或要求擱置中。
+ERROR_ACTIVE_CONNECTIONS
+2402 (0x962)
+作用中的連線仍然存在。
+ERROR_DEVICE_IN_USE
+2404 (0x964)
+裝置正由使用中的進程使用，而且無法中斷連線。
+ERROR_UNKNOWN_PRINT_MONITOR
+3000 (0xBB8)
+指定的列印監視器未知。
+ERROR_PRINTER_DRIVER_IN_USE
+3001 (0xBB9)
+指定的印表機驅動程式目前正在使用中。
+ERROR_SPOOL_FILE_NOT_FOUND
+3002 (0xBBA)
+找不到多工緩衝處理檔案。
+ERROR_SPL_NO_STARTDOC
+3003 (0xBBB)
+未發出 StartDocPrinter 呼叫。
+ERROR_SPL_NO_ADDJOB
+3004 (0xBBC)
+未發出 AddJob 呼叫。
+ERROR_PRINT_PROCESSOR_ALREADY_INSTALLED
+3005 (0xBBD)
+已安裝指定的列印處理器。
+ERROR_PRINT_MONITOR_ALREADY_INSTALLED
+3006 (0xBBE)
+已安裝指定的列印監視器。
+ERROR_INVALID_PRINT_MONITOR
+3007 (0xBBF)
+指定的列印監視器沒有必要的函式。
+ERROR_PRINT_MONITOR_IN_USE
+3008 (0xBC0)
+指定的列印監視器目前正在使用中。
+ERROR_PRINTER_HAS_JOBS_QUEUED
+3009 (0xBC1)
+當有工作排入印表機時，不允許要求的作業。
+ERROR_SUCCESS_REBOOT_REQUIRED
+3010 (0xBC2)
+要求的作業成功。 在系統重新開機之前，變更將不會生效。
+ERROR_SUCCESS_RESTART_REQUIRED
+3011 (0xBC3)
+要求的作業成功。 在重新開機服務之前，變更將不會生效。
+ERROR_PRINTER_NOT_FOUND
+3012 (0xBC4)
+找不到印表機。
+ERROR_PRINTER_DRIVER_WARNED
+3013 (0xBC5)
+印表機驅動程式已知不可靠。
+ERROR_PRINTER_DRIVER_BLOCKED
+3014 (0xBC6)
+印表機驅動程式已知會危害系統。
+ERROR_PRINTER_DRIVER_PACKAGE_IN_USE
+3015 (0xBC7)
+指定的印表機驅動程式套件目前正在使用中。
+ERROR_CORE_DRIVER_PACKAGE_NOT_FOUND
+3016 (0xBC8)
+找不到印表機驅動程式套件所需的核心驅動程式套件。
+ERROR_FAIL_REBOOT_REQUIRED
+3017 (0xBC9)
+要求的作業失敗。 需要重新開機系統才能復原所做的變更。
+ERROR_FAIL_REBOOT_INITIATED
+3018 (0xBCA)
+要求的作業失敗。 系統重新開機已起始，以復原所做的變更。
+ERROR_PRINTER_DRIVER_DOWNLOAD_NEEDED
+3019 (0xBCB)
+在系統上找不到指定的印表機驅動程式，必須下載。
+ERROR_PRINT_JOB_RESTART_REQUIRED
+3020 (0xBCC)
+要求的列印工作無法列印。 列印系統更新需要重新提交作業。
+ERROR_INVALID_PRINTER_DRIVER_MANIFEST
+3021 (0xBCD)
+印表機驅動程式不包含有效的資訊清單，或包含太多資訊清單。
+ERROR_PRINTER_NOT_SHAREABLE
+3022 (0xBCE)
+無法共用指定的印表機。
+ERROR_REQUEST_PAUSED
+3050 (0xBEA)
+作業已暫停。
+ERROR_IO_REISSUE_AS_CACHED
+3950 (0xF6E)
+將指定的作業重新發出為快取的 IO 作業。
+
+
